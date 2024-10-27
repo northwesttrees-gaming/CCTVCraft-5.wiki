@@ -22,10 +22,10 @@ The **Aluminum Copper Cable** is a cost-effective block that offers the same ene
 | Setting | Value |
 | --- | --- |
 | Recipe type | Crafting |
-| Registry | cctvcraft:aluminum_block_crafting |
+| Registry | cctvcraft:aluminum_copper_cable_crafting |
 | Recipe Namespace | cctvcraft |
-| Recipe Group | aluminum_block |
-| Crafting Book Category | Building |
+| Recipe Group | copper_cable |
+| Crafting Book Category | Misc |
 | Is crafting shapeless | false |
 
 # Properties
