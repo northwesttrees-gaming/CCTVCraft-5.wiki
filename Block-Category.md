@@ -1,6 +1,17 @@
 # Block Pages
 ### Building
+- Aluminum Bars
 - [Aluminum Block](https://github.com/northwesttrees-gaming/cctvcraft/wiki/Aluminum-Block)
+- Aluminum Door
+- Aluminum Fence
+- Aluminum Gate
+- Aluminum Slab
+- Aluminum Stairs
+- Aluminum Trapdoor
 ### Energy
 - [Aluminum Copper Cable](https://github.com/northwesttrees-gaming/cctvcraft/wiki/Aluminum-Copper-Cable)
 - [Aluminum Copper Cable Block](https://github.com/northwesttrees-gaming/cctvcraft/wiki/Aluminum-Copper-Cable-Block)
+### Ores
+- Aluminum Deepslate Ore
+- Aluminum Ore
+- Raw Aluminum Block
