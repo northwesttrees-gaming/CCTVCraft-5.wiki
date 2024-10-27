@@ -1,1 +1,4 @@
-Welcome to the cctvcraft wiki!
+# Welcome to the cctvcraft wiki!
+
+# Pages
+- Blocks
