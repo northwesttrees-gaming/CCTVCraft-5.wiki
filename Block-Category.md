@@ -14,4 +14,4 @@
 ### Ores
 - Aluminum Deepslate Ore
 - Aluminum Ore
-- Raw Aluminum Block
+- [Raw Aluminum Block](https://github.com/northwesttrees-gaming/cctvcraft/wiki/Raw-Aluminum-Block)
