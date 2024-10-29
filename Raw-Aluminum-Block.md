@@ -1,5 +1,5 @@
 # Overview
-The Raw Aluminum Block is designed for efficient resource compression and decorative use. It stores Raw Aluminum at nine times the density of a single item, providing compact storage. Additionally, it can be crafted back into nine individual pieces of Raw Aluminum when needed.
+The Raw Aluminum Block is designed for efficient resource compression and decorative use. It stores [Raw Aluminum](https://github.com/northwesttrees-gaming/cctvcraft/wiki/Raw-Aluminum) at nine times the density of a single item, providing compact storage. Additionally, it can be crafted back into nine individual pieces of Raw Aluminum when needed.
 
 # Recipes
 ## Crafting
@@ -19,7 +19,7 @@ The Raw Aluminum Block is designed for efficient resource compression and decora
 | Setting | Value |
 | --- | --- |
 | Recipe type | Crafting |
-| Registry | cctvcraft:raw_aluminum_block_crafting |
+| Registry | raw_aluminum_block_crafting |
 | Recipe Namespace | cctvcraft |
 | Recipe Group | raw_aluminum_block |
 | Crafting Book Category | Building |
