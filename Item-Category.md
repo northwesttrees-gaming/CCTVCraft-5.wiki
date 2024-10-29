@@ -2,4 +2,4 @@
 ### Resources
 - Aluminum Ingot
 - Aluminum Nugget
-- Raw Aluminum
+- [Raw Aluminum](https://github.com/northwesttrees-gaming/cctvcraft/wiki/Raw-Aluminum)
