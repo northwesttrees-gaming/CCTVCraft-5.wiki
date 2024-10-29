@@ -18,7 +18,7 @@
 ### Recipe Settings
 | Setting | Value |
 | --- | --- |
-| Recipe type | Crafting |
+| Recipe type | Smelting |
 | Registry | aluminum_ingot_smelting |
 | Recipe Namespace | cctvcraft |
 | Recipe Group | raw_aluminum |
@@ -42,7 +42,7 @@
 ### Recipe Settings
 | Setting | Value |
 | --- | --- |
-| Recipe type | Crafting |
+| Recipe type | Blasting |
 | Registry | aluminum_ingot_blasting |
 | Recipe Namespace | cctvcraft |
 | Recipe Group | raw_aluminum |
