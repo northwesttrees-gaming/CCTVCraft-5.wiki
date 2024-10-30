@@ -11,9 +11,6 @@
 ### Energy
 - [Aluminum Copper Cable](https://github.com/northwesttrees-gaming/cctvcraft/wiki/Aluminum-Copper-Cable)
 - [Aluminum Copper Cable Block](https://github.com/northwesttrees-gaming/cctvcraft/wiki/Aluminum-Copper-Cable-Block)
-- LEC Battery
-- LEC Charcoal Generator
-- LEC Solar Panel
 
 ### Ores
 - Aluminum Deepslate Ore
