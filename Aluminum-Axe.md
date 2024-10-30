@@ -25,9 +25,9 @@ Crafting an Aluminum Axe requires bamboo along with Aluminum, adding a bit more 
 | --- | --- |
 | Recipe type | Crafting |
 | Registry | aluminum_axe_crafting |
-| Recipe Namespace | cctvcraft |
-| Recipe Group | aluminum_axe |
-| Crafting Book Category | Misc |
+| Recipe namespace | cctvcraft |
+| Recipe group | aluminum_axe |
+| Crafting book category | Misc |
 | Is crafting shapeless | false |
 
 # Properties
@@ -35,7 +35,7 @@ Crafting an Aluminum Axe requires bamboo along with Aluminum, adding a bit more 
 | --- | --- |
 | Creative tab | CCTVCraft |
 | Type | Axe |
-| Tool Tier | Stone |
+| Tool tier | Stone |
 | Efficiency | 5 |
 | Enchantability | 10 |
 | Attack damage | 9 |
