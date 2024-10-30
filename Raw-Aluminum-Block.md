@@ -20,9 +20,9 @@ The Raw Aluminum Block is designed for efficient resource compression and decora
 | --- | --- |
 | Recipe type | Crafting |
 | Registry | raw_aluminum_block_crafting |
-| Recipe Namespace | cctvcraft |
-| Recipe Group | raw_aluminum_block |
-| Crafting Book Category | Building |
+| Recipe namespace | cctvcraft |
+| Recipe group | raw_aluminum_block |
+| Crafting book category | Building |
 | Is crafting shapeless | false |
 
 # Properties
@@ -47,9 +47,9 @@ The Raw Aluminum Block is designed for efficient resource compression and decora
 
 | Type | Namespace | Path | Tags & Items |
 | --- | --- | --- | --- |
-| Block/Item | cctvcraft | raw/aluminum_block | neoforge, forge |
-| Block/Item | neoforge | raw/aluminum_block | cctvcraft:aluminum_block |
-| Block/Item | forge | raw/aluminum_block | cctvcraft:aluminum_block |
+| Block/item | cctvcraft | raw/aluminum_block | neoforge, forge |
+| Block/item | neoforge | raw/aluminum_block | cctvcraft:aluminum_block |
+| Block/item | forge | raw/aluminum_block | cctvcraft:aluminum_block |
 
 # Changes
 ### CCTVCraft 5
