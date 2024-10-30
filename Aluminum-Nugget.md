@@ -20,9 +20,9 @@
 | --- | --- |
 | Recipe type | Crafting |
 | Registry | aluminum_nugget_crafting |
-| Recipe Namespace | cctvcraft |
-| Recipe Group | aluminum_nugget |
-| Crafting Book Category | Misc |
+| Recipe namespace | cctvcraft |
+| Recipe group | aluminum_nugget |
+| Crafting book category | Misc |
 | Is crafting shapeless | false |
 
 ## Smelting
@@ -43,9 +43,9 @@
 | --- | --- |
 | Recipe type | Smelting |
 | Registry | aluminum_nugget_smelting |
-| Recipe Namespace | cctvcraft |
-| Recipe Group | aluminum_nugget |
-| Crafting Book Category | Misc |
+| Recipe namespace | cctvcraft |
+| Recipe group | aluminum_nugget |
+| Crafting book category | Misc |
 | Smelting XP reward | 1 |
 | Smelting time | 200 |
 
@@ -67,9 +67,9 @@
 | --- | --- |
 | Recipe type | Blasting |
 | Registry | aluminum_nugget_blasting |
-| Recipe Namespace | cctvcraft |
-| Recipe Group | aluminum_nugget |
-| Crafting Book Category | Misc |
+| Recipe namespace | cctvcraft |
+| Recipe group | aluminum_nugget |
+| Crafting book category | Misc |
 | Smelting XP reward | 1 |
 | Blasting time | 100 |
 
