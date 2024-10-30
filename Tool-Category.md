@@ -1,5 +1,5 @@
 # Tool Pages
-- Aluminum Axe
+- [Aluminum Axe](https://github.com/northwesttrees-gaming/cctvcraft/wiki/Aluminum-Axe)
 - Aluminum Hoe
 - Aluminum Pickaxe
 - Aluminum Shovel
