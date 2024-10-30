@@ -20,9 +20,9 @@ The **Aluminum Block** serves both as a building material and a method for stori
 | --- | --- |
 | Recipe type | Crafting |
 | Registry | cctvcraft:aluminum_block_crafting |
-| Recipe Namespace | cctvcraft |
-| Recipe Group | aluminum_block |
-| Crafting Book Category | Building |
+| Recipe namespace | cctvcraft |
+| Recipe group | aluminum_block |
+| Crafting book category | Building |
 | Is crafting shapeless | false |
 
 # Properties
