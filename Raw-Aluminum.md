@@ -20,9 +20,9 @@
 | --- | --- |
 | Recipe type | Crafting |
 | Registry | raw_aluminum_crafting |
-| Recipe Namespace | cctvcraft |
-| Recipe Group | raw_aluminum |
-| Crafting Book Category | Building |
+| Recipe namespace | cctvcraft |
+| Recipe group | raw_aluminum |
+| Crafting book category | Building |
 | Is crafting shapeless | false |
 
 # Properties
