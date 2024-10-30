@@ -71,7 +71,7 @@ Aluminum Ingots are a foundational material, making them critical to many crafti
 | Recipe type | Smelting |
 | Registry | aluminum_ingot_smelting |
 | Recipe Namespace | cctvcraft |
-| Recipe Group | raw_aluminum |
+| Recipe Group | aluminum_ingot |
 | Crafting Book Category | Misc |
 | Smelting XP reward | 1 |
 | Smelting time | 200 |
@@ -95,7 +95,7 @@ Aluminum Ingots are a foundational material, making them critical to many crafti
 | Recipe type | Blasting |
 | Registry | aluminum_ingot_blasting |
 | Recipe Namespace | cctvcraft |
-| Recipe Group | raw_aluminum |
+| Recipe Group | aluminum_ingot |
 | Crafting Book Category | Misc |
 | Smelting XP reward | 1 |
 | Blasting time | 100 |
