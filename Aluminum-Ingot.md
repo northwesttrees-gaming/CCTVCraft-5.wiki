@@ -132,7 +132,7 @@ Aluminum Ingots are a foundational material, making them critical to many crafti
 - Aluminum Helmet
 - Aluminum Hoe
 - Aluminum Leggings
-- Aluminum Nugget
+- [Aluminum Nugget](https://github.com/northwesttrees-gaming/cctvcraft/wiki/Aluminum-Nugget)
 - Aluminum Pickaxe
 - Aluminum Shovel
 - Aluminum Slab
