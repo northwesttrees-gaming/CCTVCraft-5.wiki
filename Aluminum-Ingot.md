@@ -25,9 +25,9 @@ Aluminum Ingots are a foundational material, making them critical to many crafti
 | --- | --- |
 | Recipe type | Crafting |
 | Registry | aluminum_ingot_from_nugget_crafting |
-| Recipe Namespace | cctvcraft |
-| Recipe Group | aluminum_ingot |
-| Crafting Book Category | Misc |
+| Recipe namespace | cctvcraft |
+| Recipe group | aluminum_ingot |
+| Crafting book category | Misc |
 | Is crafting shapeless | false |
 
 ### Recipe 2
@@ -47,9 +47,9 @@ Aluminum Ingots are a foundational material, making them critical to many crafti
 | --- | --- |
 | Recipe type | Crafting |
 | Registry | aluminum_ingot_from_block_crafting |
-| Recipe Namespace | cctvcraft |
-| Recipe Group | aluminum_ingot |
-| Crafting Book Category | Misc |
+| Recipe namespace | cctvcraft |
+| Recipe group | aluminum_ingot |
+| Crafting book category | Misc |
 | Is crafting shapeless | false |
 
 ## Smelting
@@ -70,9 +70,9 @@ Aluminum Ingots are a foundational material, making them critical to many crafti
 | --- | --- |
 | Recipe type | Smelting |
 | Registry | aluminum_ingot_smelting |
-| Recipe Namespace | cctvcraft |
-| Recipe Group | aluminum_ingot |
-| Crafting Book Category | Misc |
+| Recipe namespace | cctvcraft |
+| Recipe group | aluminum_ingot |
+| Crafting book category | Misc |
 | Smelting XP reward | 1 |
 | Smelting time | 200 |
 
@@ -94,9 +94,9 @@ Aluminum Ingots are a foundational material, making them critical to many crafti
 | --- | --- |
 | Recipe type | Blasting |
 | Registry | aluminum_ingot_blasting |
-| Recipe Namespace | cctvcraft |
-| Recipe Group | aluminum_ingot |
-| Crafting Book Category | Misc |
+| Recipe namespace | cctvcraft |
+| Recipe group | aluminum_ingot |
+| Crafting book category | Misc |
 | Smelting XP reward | 1 |
 | Blasting time | 100 |
 
@@ -119,7 +119,7 @@ Aluminum Ingots are a foundational material, making them critical to many crafti
 | Item | forge | ingots/aluminum | cctvcraft:aluminum_ingot |
 
 # Uses
-- Aluminum Axe
+- [Aluminum Axe](https://github.com/northwesttrees-gaming/cctvcraft/wiki/Aluminum-Axe)
 - Aluminum Bars
 - [Aluminum Block](https://github.com/northwesttrees-gaming/cctvcraft/wiki/Aluminum-Block)
 - Aluminum Boots
@@ -145,5 +145,5 @@ Aluminum Ingots are a foundational material, making them critical to many crafti
 - ``1.0.0``
   - Added the Aluminum Ingot.
   - Added the Aluminum Ingot texture.
-  - Added the Aluminum Ingot smelting and blasting recipe.
+  - Added the Aluminum Ingot smelting blasting and crafting recipe.
   - Added the Aluminum Ingot item tags for CCTVCraft, Forge, and NeoForge.
