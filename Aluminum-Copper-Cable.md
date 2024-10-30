@@ -23,9 +23,9 @@ The **Aluminum Copper Cable** is a cost-effective block that offers the same ene
 | --- | --- |
 | Recipe type | Crafting |
 | Registry | cctvcraft:aluminum_copper_cable_crafting |
-| Recipe Namespace | cctvcraft |
-| Recipe Group | copper_cable |
-| Crafting Book Category | Misc |
+| Recipe namespace | cctvcraft |
+| Recipe group | copper_cable |
+| Crafting book category | Misc |
 | Is crafting shapeless | false |
 
 # Properties
@@ -73,9 +73,9 @@ The **Aluminum Copper Cable** is a cost-effective block that offers the same ene
 
 | Type | Namespace | Path | Tags & Items |
 | --- | --- | --- | --- |
-| Block/Item | cctvcraft | wires/copper | neoforge, forge |
-| Block/Item | neoforge | wires/copper | cctvcraft:aluminum_copper_cable |
-| Block/Item | forge | wires/copper | cctvcraft:aluminum_copper_cable |
+| Block/item | cctvcraft | wires/copper | neoforge, forge |
+| Block/item | neoforge | wires/copper | cctvcraft:aluminum_copper_cable |
+| Block/item | forge | wires/copper | cctvcraft:aluminum_copper_cable |
 
 # Changes
 ### CCTVCraft 5
