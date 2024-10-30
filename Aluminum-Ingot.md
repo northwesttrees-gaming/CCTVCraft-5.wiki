@@ -1,10 +1,60 @@
 # Overview
-**Aluminum Ingots** are a key component in many CCTVCraft 5 recipes. They are created by smelting [Raw Aluminum](https://github.com/northwesttrees-gaming/cctvcraft/wiki/Raw-Aluminum) in either a Furnace or Blast Furnace. Aluminum Ingots serve as a versatile crafting material essential for various advanced items within the mod.
+Aluminum Ingots are a cornerstone resource in CCTVCraft 5 and are essential for various crafting recipes. They can be obtained in multiple ways:
+
+- Smelting or Blasting: Smelt [Raw Aluminum](https://github.com/northwesttrees-gaming/cctvcraft/wiki/Raw-Aluminum) in a Furnace or Blast Furnace.
+- Crafting: Combine nine [Aluminum Nuggets](https://github.com/northwesttrees-gaming/cctvcraft/wiki/Aluminum-Nugget) or break down an [Aluminum Block](https://github.com/northwesttrees-gaming/cctvcraft/wiki/Aluminum-Block) to create individual ingots.  
+
+Aluminum Ingots are a foundational material, making them critical to many crafting processes throughout the mod.
 
 # Recipes
+## Crafting
+### Recipe 1
+![Recipe 1](https://github.com/northwesttrees-gaming/cctvcraft/blob/main/wiki/images/recipes/aluminum_ingot_from_nugget_crafting.png)
+### Recipe Tags
+> [!NOTE]
+> Though recipes are under the cctvcraft namespace tags from both Forge and NeoForge namespaces are imported for compatibility.
+
+| Type | Namespace | Path | Tags & Items |
+| --- | --- | --- | --- |
+| Item | cctvcraft | nuggets/aluminum | neoforge, forge |
+| Item | neoforge | nuggets/aluminum | cctvcraft:aluminum_nugget |
+| Item | forge | nuggets/aluminum | cctvcraft:aluminum_nugget |
+
+### Recipe Settings
+| Setting | Value |
+| --- | --- |
+| Recipe type | Crafting |
+| Registry | aluminum_ingot_from_nugget_crafting |
+| Recipe Namespace | cctvcraft |
+| Recipe Group | aluminum_ingot |
+| Crafting Book Category | Misc |
+| Is crafting shapeless | false |
+
+### Recipe 2
+![Recipe 2](https://github.com/northwesttrees-gaming/cctvcraft/blob/main/wiki/images/recipes/aluminum_ingot_from_block_crafting.png)
+### Recipe Tags
+> [!NOTE]
+> Though recipes are under the cctvcraft namespace tags from both Forge and NeoForge namespaces are imported for compatibility.
+
+| Type | Namespace | Path | Tags & Items |
+| --- | --- | --- | --- |
+| Item | cctvcraft | blocks/aluminum | neoforge, forge |
+| Item | neoforge | blocks/aluminum | cctvcraft:aluminum_block |
+| Item | forge | blocks/aluminum | cctvcraft:aluminum_block |
+
+### Recipe Settings
+| Setting | Value |
+| --- | --- |
+| Recipe type | Crafting |
+| Registry | aluminum_ingot_from_block_crafting |
+| Recipe Namespace | cctvcraft |
+| Recipe Group | aluminum_ingot |
+| Crafting Book Category | Misc |
+| Is crafting shapeless | false |
+
 ## Smelting
 ### Recipe
-![Recipe 1](https://github.com/northwesttrees-gaming/cctvcraft/blob/main/wiki/images/recipes/aluminum_ingot_smelting.png)
+![Recipe 3](https://github.com/northwesttrees-gaming/cctvcraft/blob/main/wiki/images/recipes/aluminum_ingot_smelting.png)
 ### Recipe Tags
 > [!NOTE]
 > Though recipes are under the cctvcraft namespace tags from both Forge and NeoForge namespaces are imported for compatibility.
@@ -28,7 +78,7 @@
 
 ## Blasting
 ### Recipe
-![Recipe 2](https://github.com/northwesttrees-gaming/cctvcraft/blob/main/wiki/images/recipes/aluminum_ingot_blasting.png)
+![Recipe 4](https://github.com/northwesttrees-gaming/cctvcraft/blob/main/wiki/images/recipes/aluminum_ingot_blasting.png)
 ### Recipe Tags
 > [!NOTE]
 > Though recipes are under the cctvcraft namespace tags from both Forge and NeoForge namespaces are imported for compatibility.
