@@ -5,7 +5,7 @@ Crafting an Aluminum Axe requires bamboo along with Aluminum, adding a bit more 
 
 # Recipes
 ## Crafting
-### Recipe 1
+### Recipe
 ![Recipe 1](https://github.com/northwesttrees-gaming/cctvcraft/blob/main/wiki/images/recipes/aluminum_axe_crafting.png)
 ### Recipe Tags
 > [!NOTE]
