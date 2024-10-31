@@ -13,6 +13,6 @@
 - [Aluminum Copper Cable Block](https://github.com/northwesttrees-gaming/cctvcraft/wiki/Aluminum-Copper-Cable-Block)
 
 ### Ores
-- Aluminum Deepslate Ore
+- [Aluminum Deepslate Ore](https://github.com/northwesttrees-gaming/cctvcraft/wiki/Aluminum-Deepslate-Ore)
 - Aluminum Ore
 - [Raw Aluminum Block](https://github.com/northwesttrees-gaming/cctvcraft/wiki/Raw-Aluminum-Block)
