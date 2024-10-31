@@ -1,5 +1,5 @@
 # Overview
-**Raw Aluminum** is a vital resource in CCTVCraft 5, primarily used to craft [Aluminum Ingots](https://github.com/northwesttrees-gaming/cctvcraft/wiki/Aluminum-Ingot), which have various applications throughout the mod. Players can also compress Raw Aluminum into a [Raw Aluminum Block](https://github.com/northwesttrees-gaming/cctvcraft/wiki/Raw-Aluminum-Block) by crafting with 9 Raw Aluminum. This resource is mined from ``Aluminum Ore`` and ``Aluminum Deepslate Ore``, located between Y levels -24 and 56 in the Overworld.
+**Raw Aluminum** is a vital resource in CCTVCraft 5, primarily used to craft [Aluminum Ingots](https://github.com/northwesttrees-gaming/cctvcraft/wiki/Aluminum-Ingot), which have various applications throughout the mod. Players can also compress Raw Aluminum into a [Raw Aluminum Block](https://github.com/northwesttrees-gaming/cctvcraft/wiki/Raw-Aluminum-Block) by crafting with 9 Raw Aluminum. This resource is mined from ``Aluminum Ore`` and [Aluminum Deepslate Ore](https://github.com/northwesttrees-gaming/cctvcraft/wiki/Aluminum-Deepslate-Ore), located between Y levels -24 and 56 in the Overworld.
 
 # Recipes
 ## Crafting
