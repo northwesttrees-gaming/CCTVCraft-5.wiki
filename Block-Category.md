@@ -2,7 +2,7 @@
 ### Building
 - Aluminum Bars
 - [Aluminum Block](https://github.com/northwesttrees-gaming/cctvcraft/wiki/Aluminum-Block)
-- Aluminum Door
+- [Aluminum Door](https://github.com/northwesttrees-gaming/cctvcraft/wiki/Aluminum-Door)
 - Aluminum Fence
 - Aluminum Gate
 - Aluminum Slab
