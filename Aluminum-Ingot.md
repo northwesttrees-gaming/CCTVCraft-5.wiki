@@ -125,7 +125,7 @@ Aluminum Ingots are a foundational material, making them critical to many crafti
 - [Aluminum Boots](https://github.com/northwesttrees-gaming/cctvcraft/wiki/Aluminum-Boots)
 - [Aluminum Copper Cable](https://github.com/northwesttrees-gaming/cctvcraft/wiki/Aluminum-Copper-Cable)
 - [Aluminum Copper Cable Block](https://github.com/northwesttrees-gaming/cctvcraft/wiki/Aluminum-Copper-Cable-Block)
-- Aluminum Chestplate
+- [Aluminum Chestplate](https://github.com/northwesttrees-gaming/cctvcraft/wiki/Aluminum-Chestplate)
 - Aluminum Door
 - Aluminum Fence
 - Aluminum Gate
