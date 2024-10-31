@@ -14,7 +14,7 @@ Both [Aluminum Ore](https://github.com/northwesttrees-gaming/cctvcraft/wiki/Alum
 | Tool type | Pickaxe |
 | Tool tier | Stone |
 | Drops | Loot Table |
-| Sound | Metal |
+| Sound | Stone |
 | Map color | Deepslate |
 | Piston | Normal |
 | AI pathfinding | Blocked |
