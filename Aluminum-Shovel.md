@@ -34,7 +34,7 @@ Crafting an Aluminum Shovel requires bamboo along with Aluminum, adding a bit mo
 | Property | Value |
 | --- | --- |
 | Creative tab | CCTVCraft |
-| Type | Pickaxe |
+| Type | Shovel |
 | Tool tier | Stone |
 | Efficiency | 5 |
 | Enchantability | 10 |
