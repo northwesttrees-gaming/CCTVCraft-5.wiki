@@ -1,5 +1,5 @@
 # Armor Pages
-- Aluminum Boots
+- [Aluminum Boots](https://github.com/northwesttrees-gaming/cctvcraft/wiki/Aluminum-Boots)
 - Aluminum Chestplate
 - Aluminum Helmet
 - Aluminum Leggings
