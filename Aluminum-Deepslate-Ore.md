@@ -1,7 +1,7 @@
 # Overview
 Both [Aluminum Ore](https://github.com/northwesttrees-gaming/cctvcraft/wiki/Aluminum-Ore) and Aluminum Deepslate Ore are generated using the same feature, with the Deepslate variation appearing exclusively below Y level 0.
-- Drops: Mining these ores yields 1 to 3 pieces of [Raw Aluminum](https://github.com/northwesttrees-gaming/cctvcraft/wiki/Raw-Aluminum) without Silk Touch and is affected by the Fortune enchantment.
 - Silk Touch: When mined with Silk Touch, the ore block itself will drop, allowing for strategic collection and storage.
+- Drops: Mining these ores yields 1 to 3 pieces of [Raw Aluminum](https://github.com/northwesttrees-gaming/cctvcraft/wiki/Raw-Aluminum) without Silk Touch and is affected by the Fortune enchantment.
 
 # Properties
 | Property | Value |
