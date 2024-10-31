@@ -137,7 +137,7 @@ Aluminum Ingots are a foundational material, making them critical to many crafti
 - [Aluminum Shovel](https://github.com/northwesttrees-gaming/cctvcraft/wiki/Aluminum-Shovel)
 - Aluminum Slab
 - Aluminum Stairs
-- Aluminum Sword
+- [Aluminum Sword](https://github.com/northwesttrees-gaming/cctvcraft/wiki/Aluminum-Sword)
 - Aluminum Trapdoor
 
 # Changes
