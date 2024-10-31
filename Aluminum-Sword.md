@@ -6,7 +6,7 @@ Crafting an Aluminum Sword requires bamboo along with Aluminum, adding a bit mor
 # Recipes
 ## Crafting
 ### Recipe
-![Recipe 1](https://github.com/northwesttrees-gaming/cctvcraft/blob/main/wiki/images/recipes/aluminum_axe_crafting.png)
+![Recipe 1](https://github.com/northwesttrees-gaming/cctvcraft/blob/main/wiki/images/recipes/aluminum_sword_crafting.png)
 ### Recipe Tags
 > [!NOTE]
 > Though recipes are under the cctvcraft namespace tags from both Forge and NeoForge namespaces are imported for compatibility.
