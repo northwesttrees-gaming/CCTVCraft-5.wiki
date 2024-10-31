@@ -129,7 +129,7 @@ Aluminum Ingots are a foundational material, making them critical to many crafti
 - Aluminum Door
 - Aluminum Fence
 - Aluminum Gate
-- Aluminum Helmet
+- [Aluminum Helmet](https://github.com/northwesttrees-gaming/cctvcraft/wiki/Aluminum-Helmet)
 - [Aluminum Hoe](https://github.com/northwesttrees-gaming/cctvcraft/wiki/Aluminum-Hoe)
 - Aluminum Leggings
 - [Aluminum Nugget](https://github.com/northwesttrees-gaming/cctvcraft/wiki/Aluminum-Nugget)
