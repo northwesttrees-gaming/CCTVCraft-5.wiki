@@ -52,7 +52,7 @@ The Aluminum Stairs is a versatile building block ideal for creating half-block 
 | Creative tab | CCTVCraft |
 | Hardness | 5 |
 | Resistance | 6 |
-| Rotation | Slab |
+| Rotation | Stairs |
 | Requires correct tool | True |
 | Tool type | Pickaxe |
 | Tool tier | Stone |
