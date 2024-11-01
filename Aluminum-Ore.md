@@ -44,9 +44,18 @@ Aluminum Ore generates in clusters of up to 9 blocks using specific generation f
 | Namespace | cctvcraft |
 | Loottable type | Block |
 
+# Minecraft Tags
+> [!NOTE]
+> These tags may be used by other mods or in CCTVCraft.
+
+| Type | Namespace | Path | Tags & Items |
+| --- | --- | --- | --- |
+| Block | cctvcraft | recipes/aluminum | cctvcraft:aluminum_ore |
+
 # Changes
 ### CCTVCraft 5
 - ``1.0.0``
   - Added the Aluminum Ore.
   - Added the Aluminum Ore texture.
   - Added the Aluminum Ore Loottable.
+  - Added the Aluminum Ore block tag.
