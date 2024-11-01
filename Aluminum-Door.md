@@ -41,6 +41,14 @@ The Aluminum Door combines the durability of an iron door with the convenience o
 | Piston | Destroy |
 | AI pathfinding | Default |
 
+# Minecraft Tags
+> [!NOTE]
+> These tags may be used by other mods or in CCTVCraft.
+
+| Type | Namespace | Path | Tags & Items |
+| --- | --- | --- | --- |
+| Block | cctvcraft | recipes/aluminum | cctvcraft:aluminum_door |
+
 # Changes
 ### CCTVCraft 5
 - ``1.0.0``
