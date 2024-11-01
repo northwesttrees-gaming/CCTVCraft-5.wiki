@@ -31,7 +31,7 @@ Aluminum Bars are a pane-like block ideal for visibility and decoration in build
 | Creative tab | CCTVCraft |
 | Hardness | 5 |
 | Resistance | 6 |
-| Rotation | None |
+| Rotation | Panes |
 | Requires correct tool | True |
 | Tool type | Pickaxe |
 | Tool tier | Stone |
