@@ -44,6 +44,14 @@ Aluminum Ore generates in clusters of up to 9 blocks using specific generation f
 | Namespace | cctvcraft |
 | Loottable type | Block |
 
+# Minecraft Tags
+> [!NOTE]
+> These tags may be used by other mods or in CCTVCraft.
+
+| Type | Namespace | Path | Tags & Items |
+| --- | --- | --- | --- |
+| Block | cctvcraft | recipes/aluminum | cctvcraft:aluminum_deepslate_ore |
+
 # Changes
 ### CCTVCraft 5
 - ``1.0.0``
