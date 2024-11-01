@@ -1,6 +1,6 @@
 # Block Pages
 ### Building
-- Aluminum Bars
+- [Aluminum Bars](https://github.com/northwesttrees-gaming/cctvcraft/wiki/Aluminum-Bars)
 - [Aluminum Block](https://github.com/northwesttrees-gaming/cctvcraft/wiki/Aluminum-Block)
 - Aluminum Button
 - [Aluminum Door](https://github.com/northwesttrees-gaming/cctvcraft/wiki/Aluminum-Door)
