@@ -1,6 +1,8 @@
 # Overview
 **Aluminum Nuggets** can be obtained by smelting or blasting aluminum tools and aluminum armor. Alternatively, you can craft nine Aluminum Nuggets from an [Aluminum Ingot](https://github.com/northwesttrees-gaming/cctvcraft/wiki/Aluminum-Ingot). Like other metal resources, nine nuggets can be combined to form a single Aluminum Ingot, providing flexibility for crafting and resource management.
 
+Aluminum Nuggets have multiple uses, including crafting [Aluminum Buttons](https://github.com/northwesttrees-gaming/cctvcraft/wiki/Aluminum-Button), which are useful for triggering Redstone devices and circuits. This versatility makes Aluminum Nuggets a valuable resource for both functional and decorative applications in CCTVCraft 5.
+
 # Recipes
 ## Crafting
 ### Recipe
