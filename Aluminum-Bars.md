@@ -47,7 +47,7 @@ Aluminum Bars are a pane-like block ideal for visibility and decoration in build
 
 | Type | Namespace | Path | Tags & Items |
 | --- | --- | --- | --- |
-| Block/Item | cctvcraft | recipes/aluminum | cctvcraft:aluminum_bars |
+| Block | cctvcraft | recipes/aluminum | cctvcraft:aluminum_bars |
 
 # Changes
 ### CCTVCraft 5
