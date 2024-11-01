@@ -55,3 +55,4 @@ The Aluminum Door combines the durability of an iron door with the convenience o
   - Added the Aluminum Door.
   - Added the Aluminum Door block and item textures.
   - Added the Aluminum Door crafting recipe.
+  - Added the Aluminum Door block tag.
