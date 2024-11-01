@@ -120,10 +120,9 @@ Aluminum Ingots are a foundational material, making them critical to many crafti
 
 # Uses
 - [Aluminum Axe](https://github.com/northwesttrees-gaming/cctvcraft/wiki/Aluminum-Axe)
-- Aluminum Bars
+- [Aluminum Bars](https://github.com/northwesttrees-gaming/cctvcraft/wiki/Aluminum-Bars)
 - [Aluminum Block](https://github.com/northwesttrees-gaming/cctvcraft/wiki/Aluminum-Block)
 - [Aluminum Boots](https://github.com/northwesttrees-gaming/cctvcraft/wiki/Aluminum-Boots)
-- [Aluminum Button](https://github.com/northwesttrees-gaming/cctvcraft/wiki/Aluminum-Button)
 - [Aluminum Copper Cable](https://github.com/northwesttrees-gaming/cctvcraft/wiki/Aluminum-Copper-Cable)
 - [Aluminum Copper Cable Block](https://github.com/northwesttrees-gaming/cctvcraft/wiki/Aluminum-Copper-Cable-Block)
 - [Aluminum Chestplate](https://github.com/northwesttrees-gaming/cctvcraft/wiki/Aluminum-Chestplate)
