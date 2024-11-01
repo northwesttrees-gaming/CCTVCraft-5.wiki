@@ -1,5 +1,5 @@
 # Overview
-The **Aluminum Block** serves both as a building material and a method for storing [Aluminum Ingots](https://github.com/northwesttrees-gaming/CCTVCraft/wiki/Aluminum-Ingot). Similar to the Iron Block in the vanilla game, it allows for compact storage of up to 9 aluminum ingots, providing an efficient way to save inventory space. Also this block is used in the crafting for a few blocks including [Aluminum Slab](https://github.com/northwesttrees-gaming/cctvcraft/wiki/Aluminum-Slab), and [Aluminum Stairs](https://github.com/northwesttrees-gaming/cctvcraft/wiki/Aluminum-Stairs)
+The **Aluminum Block** serves both as a building material and a method for storing [Aluminum Ingots](https://github.com/northwesttrees-gaming/CCTVCraft/wiki/Aluminum-Ingot). Similar to the Iron Block in the vanilla game, it allows for compact storage of up to 9 aluminum ingots, providing an efficient way to save inventory space. This block is used in the crafting for a few blocks including [Aluminum Slab](https://github.com/northwesttrees-gaming/cctvcraft/wiki/Aluminum-Slab), [Aluminum Stairs](https://github.com/northwesttrees-gaming/cctvcraft/wiki/Aluminum-Stairs), [Aluminum Fences](https://github.com/northwesttrees-gaming/cctvcraft/wiki/Aluminum-Fence), and [Aluminum Gates](https://github.com/northwesttrees-gaming/cctvcraft/wiki/Aluminum-Gate)
 
 # Recipes
 ## Crafting
