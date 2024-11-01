@@ -22,7 +22,7 @@ When a block is considered for energy transfer, the system follows these verific
 # Recipes
 ## Crafting
 ### Recipe
-![Recipe 1](https://github.com/northwesttrees-gaming/cctvcraft/blob/main/wiki/images/recipes/aluminum_copper_cable_block_crafting.png)
+![Recipe 1](https://github.com/northwesttrees-gaming/cctvcraft/blob/main/wiki/images/recipes/leg_cable_block_crafting.png)
 ### Recipe Tags
 > [!NOTE]
 > Though recipes are under the cctvcraft namespace tags from both Forge and NeoForge namespaces are imported for compatibility.
