@@ -58,3 +58,4 @@ Aluminum Ore generates in clusters of up to 9 blocks using specific generation f
   - Added the Aluminum Deepslate Ore.
   - Added the Aluminum Deepslate Ore texture.
   - Added the Aluminum Deepslate Ore Loottable.
+  - Added the Aluminum Deepslate Ore block tag.
