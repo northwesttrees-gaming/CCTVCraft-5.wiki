@@ -7,7 +7,7 @@
 - [Aluminum Fence](https://github.com/northwesttrees-gaming/cctvcraft/wiki/Aluminum-Fence)
 - [Aluminum Gate](https://github.com/northwesttrees-gaming/cctvcraft/wiki/Aluminum-Gate)
 - [Aluminum Pressure Plate](https://github.com/northwesttrees-gaming/cctvcraft/wiki/Aluminum-Pressure-Plate)
-- Aluminum Slab
+- [Aluminum Slab](https://github.com/northwesttrees-gaming/cctvcraft/wiki/Aluminum-Slab)
 - Aluminum Stairs
 - Aluminum Trapdoor
 
