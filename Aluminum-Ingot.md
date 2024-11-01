@@ -123,8 +123,6 @@ Aluminum Ingots are a foundational material, making them critical to many crafti
 - [Aluminum Bars](https://github.com/northwesttrees-gaming/cctvcraft/wiki/Aluminum-Bars)
 - [Aluminum Block](https://github.com/northwesttrees-gaming/cctvcraft/wiki/Aluminum-Block)
 - [Aluminum Boots](https://github.com/northwesttrees-gaming/cctvcraft/wiki/Aluminum-Boots)
-- [Aluminum Copper Cable](https://github.com/northwesttrees-gaming/cctvcraft/wiki/Aluminum-Copper-Cable)
-- [Aluminum Copper Cable Block](https://github.com/northwesttrees-gaming/cctvcraft/wiki/Aluminum-Copper-Cable-Block)
 - [Aluminum Chestplate](https://github.com/northwesttrees-gaming/cctvcraft/wiki/Aluminum-Chestplate)
 - [Aluminum Door](https://github.com/northwesttrees-gaming/cctvcraft/wiki/Aluminum-Door)
 - [Aluminum Fence](https://github.com/northwesttrees-gaming/cctvcraft/wiki/Aluminum-Fence)
@@ -138,6 +136,8 @@ Aluminum Ingots are a foundational material, making them critical to many crafti
 - [Aluminum Shovel](https://github.com/northwesttrees-gaming/cctvcraft/wiki/Aluminum-Shovel)
 - [Aluminum Sword](https://github.com/northwesttrees-gaming/cctvcraft/wiki/Aluminum-Sword)
 - [Aluminum Trapdoor](https://github.com/northwesttrees-gaming/cctvcraft/wiki/Aluminum-Trapdoor)
+- [LEG Cable](https://github.com/northwesttrees-gaming/cctvcraft/wiki/LEG-Cable)
+- [LEG Cable Block](https://github.com/northwesttrees-gaming/cctvcraft/wiki/LEG-Cable-Block)
 
 # Changes
 ### CCTVCraft 5
