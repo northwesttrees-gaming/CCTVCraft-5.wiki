@@ -47,6 +47,7 @@ The Raw Aluminum Block is designed for efficient resource compression and decora
 
 | Type | Namespace | Path | Tags & Items |
 | --- | --- | --- | --- |
+| Block | cctvcraft | recipes/aluminum | cctvcraft:raw_aluminum_block |
 | Block/item | cctvcraft | raw/aluminum_block | neoforge, forge |
 | Block/item | neoforge | raw/aluminum_block | cctvcraft:aluminum_block |
 | Block/item | forge | raw/aluminum_block | cctvcraft:aluminum_block |
