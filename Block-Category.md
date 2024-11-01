@@ -9,7 +9,7 @@
 - [Aluminum Pressure Plate](https://github.com/northwesttrees-gaming/cctvcraft/wiki/Aluminum-Pressure-Plate)
 - [Aluminum Slab](https://github.com/northwesttrees-gaming/cctvcraft/wiki/Aluminum-Slab)
 - [Aluminum Stairs](https://github.com/northwesttrees-gaming/cctvcraft/wiki/Aluminum-Stairs)
-- Aluminum Trapdoor
+- [Aluminum Trapdoor](https://github.com/northwesttrees-gaming/cctvcraft/wiki/Aluminum-Trapdoor)
 
 ### Ores
 - [Aluminum Deepslate Ore](https://github.com/northwesttrees-gaming/cctvcraft/wiki/Aluminum-Deepslate-Ore)
