@@ -47,6 +47,7 @@ The **Aluminum Block** serves both as a building material and a method for stori
 
 | Type | Namespace | Path | Tags & Items |
 | --- | --- | --- | --- |
+| Block | cctvcraft | recipes/aluminum | cctvcraft:aluminum_block |
 | Block/Item | cctvcraft | blocks/aluminum | neoforge, forge |
 | Block/Item | neoforge | blocks/aluminum | cctvcraft:aluminum_block |
 | Block/Item | forge | blocks/aluminum | cctvcraft:aluminum_block |
