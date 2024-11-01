@@ -4,7 +4,7 @@ The Aluminum Door combines the durability of an iron door with the convenience o
 # Recipes
 ## Crafting
 ### Recipe
-![Recipe 1](https://github.com/northwesttrees-gaming/cctvcraft/blob/main/wiki/images/recipes/aluminum_door_crafting.png?raw=true)
+![Recipe 1](https://github.com/northwesttrees-gaming/cctvcraft/blob/main/wiki/images/recipes/aluminum_door_crafting.png)
 ### Recipe Tags
 > [!NOTE]
 > Though recipes are under the cctvcraft namespace tags from both Forge and NeoForge namespaces are imported for compatibility.
