@@ -63,3 +63,13 @@ cctvcraftType is used to control the item state texture for the icon of the type
 
 ### Upgrades
 cctvcraftUpgrades is a built-in system that controls the type of upgrades the chip has applied. The string requires at least one capital letter of A, B, C, D, E, or F. Though cctvcraft only applies 1 letter at a time it's possible to apply more than one through modding.
+
+| Upgrade letter | Upgrade type |
+| --- | --- |
+| A | Rotation |
+| B | Vision |
+| C | Proximity |
+| D | Wireless |
+| E | Efficiency |
+| F | Dimension |
+| empty | None |
