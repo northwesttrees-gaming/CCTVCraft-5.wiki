@@ -24,14 +24,14 @@ When the block needs repairs spark particles will spawn where blocks have air bl
 Lastly, when the block needs repairs mechanics around the block break down. Monitors will lose the ability to send and see the server messages until the server block is fixed.
 
 # Crafting
-The recipe requires 2 Copper Wires, 2 Iron Ingots, 2 Black Dye, 1 Chat Chip, 1 Glass Pane, and 1 Circuit Board.  
+The recipe requires 2 Copper Wires, 2 Iron Ingots, 2 White Dye, 1 Chat Chip, 1 Glass Pane, and 1 Circuit Board.  
   
 ![Circuit Board](https://raw.githubusercontent.com/northwesttrees-gaming/cctvcraft5/refs/heads/main/wiki/recipes/mine_chat_server_crafting.png)  
 
 ### Tags
 | Item | Tag |
 | --- | --- |
-| Black Dye | c:dyes/black |
+| White Dye | c:dyes/white |
 | [Chat Chip](https://github.com/northwesttrees-gaming/cctvcraft5/wiki/Chat-Chip) | cctvcraft:resources/chat_chip |
 | [Circuit Board](https://github.com/northwesttrees-gaming/cctvcraft5/wiki/Circuit-Board) | cctvcraft:resources/circuit_board |
 | [Copper Wire](https://github.com/northwesttrees-gaming/cctvcraft5/wiki/Copper-Wire) | c:wires/copper |
