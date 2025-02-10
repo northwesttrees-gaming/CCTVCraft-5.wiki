@@ -9,7 +9,7 @@ The recipe requires 1 Copper Wire, 1 Iron Ingot, and 1 Empty Circuit Board.
 ### Tags
 | Item | Tag |
 | --- | --- |
-| Copper Wire | c:wires/copper |
+| [Copper Wire](https://github.com/northwesttrees-gaming/cctvcraft5/wiki/Copper-Wire) | c:wires/copper |
 | [Empty Circuit Board](https://github.com/northwesttrees-gaming/cctvcraft5/wiki/Empty-Circuit-Board) | cctvcraft:resources/empty_circuit_board |
 | Iron Ingot | c:ingots/iron |
 
