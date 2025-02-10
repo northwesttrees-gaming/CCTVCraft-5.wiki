@@ -1,5 +1,5 @@
 # Server Blocks
 | Icon | Page |
 | --- | --- |
-| ![Mine Chat Server](https://raw.githubusercontent.com/northwesttrees-gaming/cctvcraft5/refs/heads/main/wiki/icons/category/page_icon_mine_chat_server.png) | [Mine Chat Server](https://github.com/northwesttrees-gaming/cctvcraft5/wiki/Mine-Chat-Server) |
 | | MCS Monitor |
+| ![Mine Chat Server](https://raw.githubusercontent.com/northwesttrees-gaming/cctvcraft5/refs/heads/main/wiki/icons/category/page_icon_mine_chat_server.png) | [Mine Chat Server](https://github.com/northwesttrees-gaming/cctvcraft5/wiki/Mine-Chat-Server) |
