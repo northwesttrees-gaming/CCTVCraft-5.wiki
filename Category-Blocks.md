@@ -1,2 +1,4 @@
 # Server Blocks
-- [Mine Chat Server](https://github.com/northwesttrees-gaming/cctvcraft5/wiki/Mine-Chat-Server)
+| Icon | Name |
+| --- | --- |
+| | [Mine Chat Server](https://github.com/northwesttrees-gaming/cctvcraft5/wiki/Mine-Chat-Server) |
