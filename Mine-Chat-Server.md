@@ -32,6 +32,7 @@ The recipe requires 2 Copper Wires, 2 Iron Ingots, 2 Black Dye, 1 Chat Chip, 1 G
 | Item | Tag |
 | --- | --- |
 | Black Dye | c:dyes/black |
+| [Chat Chip](https://github.com/northwesttrees-gaming/cctvcraft5/wiki/Chat-Chip) | cctvcraft:resources/chat_chip |
 | [Circuit Board](https://github.com/northwesttrees-gaming/cctvcraft5/wiki/Circuit-Board) | cctvcraft:resources/circuit_board |
 | [Copper Wire](https://github.com/northwesttrees-gaming/cctvcraft5/wiki/Copper-Wire) | c:wires/copper |
 | Glass Panes | c:glass_panes/colorless |
