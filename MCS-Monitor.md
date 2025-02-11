@@ -1,5 +1,5 @@
 # Overview
-The MCS Monitor block has apps that the player can use. The block uses electricity and must have a keyboard attached to the block. The block will wear down when the computer is on and will require maintenance using a wrench.
+The MCS Monitor block has apps that the player can use. The block uses electricity and must have a keyboard attached to the block. The block will wear down when the computer is on and will require maintenance using a [Wrench](https://github.com/northwesttrees-gaming/cctvcraft5/wiki/Wrench).
 
 ### Limitations 
 - Requires a keyboard and computer blocks.
