@@ -11,22 +11,7 @@ The MCS Monitor block has apps that the player can use. The block uses electrici
 - Built-in Apps
 
 ## Apps
-Below are added apps for this monitor.  
 - MineChat (Chat Server)
-
-Below are planned apps for this monitor.  
-- MCraft Mail (Email Server)
-- Doodle (Browser)
-## Browser Pages
-Below are the planned sites for this monitor.
-1. mctp://skillz.gg
-2. mctp://camera.gg
-3. mctp://estate.gg
-4. mctp://chunks.gg
-5. mctp://freebe.gg
-6. mctp://target.gg
-7. mctp://radars.gg
-
 
 # Maintenance
 Over time the block will break down and require maintenance by right-clicking on the block with a wrench.  
@@ -54,3 +39,32 @@ The recipe requires 2 Copper Wires, 3 White Dye, 1 Display, and 1 Circuit Board.
 
 # Uses
 - [Mine Chat Server](https://github.com/northwesttrees-gaming/cctvcraft5/wiki/Mine-Chat-Server)
+
+# Future Plans
+## Apps
+### VMail
+An app that the player can access that stores messages to a VMail Server.
+### Doodle
+An ap that allows players to view online apps using URL and mini search engine.
+## Doodle Sites
+### Skillz.GG
+A site that can track your skills for the mod.
+- URL: mctp://skillz.gg
+### Camera.GG
+A site to connect to your cameras remotely.
+- URL: mctp://camera.gg
+### Estate.GG
+A site where players can post their estates.
+- URL: mctp://estate.gg
+### Chunks.GG
+A site that allows you to survey a chunk and check for what resources are located in it.
+- URL: mctp://chunks.gg
+### Freebe.GG
+A site that allows players to give free items to people across the world.
+- URL: mctp://freebe.gg
+### Target.GG
+A site that allows you to use targeting blocks to attack mobs remotely.
+- URL: mctp://target.gg
+### Radars.GG
+This site allows to track entities near sensor blocks which then relay events to a Radar Server
+- URL: mctp://radars.gg
