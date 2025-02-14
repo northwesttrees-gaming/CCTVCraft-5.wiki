@@ -5,7 +5,6 @@
 - 🧪 [Planned Features](https://github.com/northwesttrees-gaming/cctvcraft5/wiki/Planned-Features)
 - 📁 [Releases](https://github.com/northwesttrees-gaming/cctvcraft5/releases)
 # Mod Sites
-- 🔗 Curseforge
-- 🔗 MCreator
-- 🔗 Modrinth
+- 🔗 [CCTVCraft - Curseforge](https://www.curseforge.com/minecraft/mc-mods/cctvcraft)
+- 🔗 [CCTVCraft - MCreator](https://mcreator.net/modification/61192/cctv-craft)
 
