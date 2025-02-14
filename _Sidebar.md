@@ -1,5 +1,5 @@
 # GitHub Navigation
-- 🐞 Bug Reports
+- 🐞 [Bug Reports](https://github.com/northwesttrees-gaming/cctvcraft5/issues/new/choose)
 - 💡 [Feature Requests](https://github.com/northwesttrees-gaming/cctvcraft5/wiki/Planned-Features)
 - 📚 [Mod Wiki](https://github.com/northwesttrees-gaming/cctvcraft5/wiki)
 - 🧪 [Planned Features](https://github.com/northwesttrees-gaming/cctvcraft5/wiki/Planned-Features)
