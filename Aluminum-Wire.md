@@ -10,6 +10,6 @@ The recipe requires 2 Wooden Planks and 1 Aluminum Ingot.
 | Item | Tag |
 | --- | --- |
 | Wooden Planks | minecraft:wooden_planks |
-| Copper Ingot | c:ingots/aluminum |
+| Aluminum Ingot | c:ingots/aluminum |
 
 # Uses
