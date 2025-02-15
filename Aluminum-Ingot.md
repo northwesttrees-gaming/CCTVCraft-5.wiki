@@ -1,0 +1,21 @@
+# Overview
+Aluminum Ingots are a crafting resource used to craft some blocks and items.  
+
+# Crafting
+The recipe requires 1 Aluminum Block
+  
+![Aluminum Ingot](https://raw.githubusercontent.com/northwesttrees-gaming/cctvcraft5/refs/heads/main/wiki/recipes/aluminum_ingot_crafting.png)  
+
+### Tags
+| Item | Tag |
+| --- | --- |
+| Aluminum Block | c:blocks/aluminum |
+
+# Blasting
+
+# Smelting
+
+# Uses
+- Aluminum Bars
+- Aluminum Block
+- [Aluminum Wire](https://github.com/northwesttrees-gaming/cctvcraft5/wiki/Aluminum-Wire)
