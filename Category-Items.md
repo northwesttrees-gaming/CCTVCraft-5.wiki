@@ -1,7 +1,7 @@
 # Technology
 | Icon | Page |
 | --- | --- |
-| | Aluminum Wire |
+| | [Aluminum Wire](https://github.com/northwesttrees-gaming/cctvcraft5/wiki/Aluminum-Wire) |
 | ![Chat Chip](https://raw.githubusercontent.com/northwesttrees-gaming/cctvcraft5/refs/heads/main/wiki/icons/category/page_icon_chat_chip.png) | [Chat Chip](https://github.com/northwesttrees-gaming/cctvcraft5/wiki/Chat-Chip) |
 | ![Circuit Board](https://raw.githubusercontent.com/northwesttrees-gaming/cctvcraft5/refs/heads/main/wiki/icons/category/page_icon_circuit_board.png) | [Circuit Board](https://github.com/northwesttrees-gaming/cctvcraft5/wiki/Circuit-Board) |
 | ![Copper Wire](https://raw.githubusercontent.com/northwesttrees-gaming/cctvcraft5/refs/heads/main/wiki/icons/category/page_icon_copper_wire.png) | [Copper Wire](https://github.com/northwesttrees-gaming/cctvcraft5/wiki/Copper-Wire) |
