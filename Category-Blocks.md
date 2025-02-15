@@ -21,3 +21,4 @@
 | Icon | Page |
 | --- | --- |
 | | Aluminum Ore |
+| | Raw Aluminum Block |
