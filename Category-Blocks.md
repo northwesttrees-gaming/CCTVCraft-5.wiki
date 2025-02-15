@@ -7,4 +7,17 @@
 # Energy Blocks
 | Icon | Page |
 | --- | --- |
+| | Aluminum Cable |
+| | Basic Battery |
 | | Basic Solar Panel |
+
+# Building
+| Icon | Page |
+| --- | --- |
+| | Aluminum Bars |
+| | Aluminum Block |
+
+# Ores
+| Icon | Page |
+| --- | --- |
+| | Aluminum Ore |
