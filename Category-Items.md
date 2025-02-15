@@ -11,5 +11,5 @@
 # Ores
 | Icon | Page |
 | --- | --- |
-| | Aluminum Ingot |
+| | [Aluminum Ingot](https://github.com/northwesttrees-gaming/cctvcraft5/wiki/Aluminum-Ingot) |
 | | Raw Aluminum |
