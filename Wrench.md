@@ -31,3 +31,10 @@ Materials are listed below.
 # Uses
 - [MCS Monitor](https://github.com/northwesttrees-gaming/cctvcraft5/wiki/MCS-Monitor)
 - [Mine Chat Server](https://github.com/northwesttrees-gaming/cctvcraft5/wiki/Mine-Chat-Server)
+
+# Changes
+- ``CCTVCraft 5.0.0``
+  - Added Wooden, Stone, Copper, Iron, Gold, Diamond and Netherite wrenches.
+  - Added crafting recipes for all wrenches.
+  - Added different durability to all wrenches.
+  - Wrenches are used to perform maintenance on some blocked.
