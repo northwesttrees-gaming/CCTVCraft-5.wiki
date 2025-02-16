@@ -13,3 +13,4 @@ The recipe requires 2 Wooden Planks and 1 Aluminum Ingot.
 | Aluminum Ingot | c:ingots/aluminum |
 
 # Uses
+- [Aluminum Cable](https://github.com/northwesttrees-gaming/cctvcraft5/wiki/Aluminum-Cable)
