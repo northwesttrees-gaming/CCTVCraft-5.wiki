@@ -57,4 +57,5 @@
 ### Wrench
 - Added Wooden, Stone, Copper, Iron, Gold, Diamond and Netherite wrenches.
 - Added crafting recipes for all wrenches.
+- Added different durability to all wrenches.
 - Wrenches are used to perform maintenance on some blocked.
