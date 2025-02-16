@@ -40,3 +40,10 @@ The recipe requires 2 Copper Wires, 2 Iron Ingots, 2 White Dye, 1 Chat Chip, 1 G
 
 # Uses
 - [MCS Monitor](https://github.com/northwesttrees-gaming/cctvcraft5/wiki/MCS-Monitor)
+
+# Changelog
+- ``CCTVCraft 5.0.0``
+  - Added the Mine Chat Server.
+  - Added support for Mine Chat Servers to save NBT data from monitors.
+  - Added maintenance requirement for Mine Chat Servers.
+  - Added crafting recipe for Mine Chat Servers.
