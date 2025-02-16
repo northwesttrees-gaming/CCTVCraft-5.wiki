@@ -1,4 +1,5 @@
 # CCTVCraft 5.0.0
+## Blocks
 ### MCS Monitor
 - Added the MCS Monitor.
 - Added MCS Monitor dyed support.
@@ -7,3 +8,9 @@
 - Added MCS Monitor password support.
 - Added MCS Monitor keyboard requirement.
 - Added MCS Monitor crafting recipe.
+
+### Mine Chat Server
+- Added the Mine Chat Server.
+- Added support for Mine Chat Servers to save NBT data from monitors.
+- Added maintenance requirement for Mine Chat Servers.
+- Added crafting recipe for Mine Chat Servers.
