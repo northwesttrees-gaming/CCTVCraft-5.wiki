@@ -4,15 +4,6 @@ The Wrench is a tool used to repair some blocks in CCTVCraft. Using the wrench o
 # Crafting
 The recipe requires 1 stick and 3 materials for the wrench type.
 Materials are listed below.
-| Material | Durability |
-| --- | --- |
-| Planks | 59 |
-| Cobblestone | 131 |
-| Copper | 151 |
-| Iron | 250 |
-| Gold | 32 |
-| Diamond | 1561 |
-| Netherite | 2031 |
   
 ![Wrench](https://raw.githubusercontent.com/northwesttrees-gaming/cctvcraft5/refs/heads/main/wiki/recipes/wrench_crafting.gif)  
 
@@ -27,6 +18,17 @@ Materials are listed below.
 | Gold | minecraft:gold_tool_materials |
 | Diamond | minecraft:daimond_tool_materials |
 | Netherite | minecraft:netherite_tool_materials |
+
+# Durability
+| Material | Durability |
+| --- | --- |
+| Planks | 59 |
+| Cobblestone | 131 |
+| Copper | 151 |
+| Iron | 250 |
+| Gold | 32 |
+| Diamond | 1561 |
+| Netherite | 2031 |
 
 # Uses
 - [MCS Monitor](https://github.com/northwesttrees-gaming/cctvcraft5/wiki/MCS-Monitor)
