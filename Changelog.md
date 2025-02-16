@@ -27,3 +27,6 @@
 - Added support for Mine Chat Servers to save NBT data from monitors.
 - Added maintenance requirement for Mine Chat Servers.
 - Added crafting recipe for Mine Chat Servers.
+### Raw Aluminum Block
+...
+## Items
