@@ -46,6 +46,15 @@
 ...
 ### Raw Aluminum
 ...
+## Particles
+### Paint Particles
+- Added 16 paint particles.
+- Paint particles spawn when a block is painted.
+### Added Spark Particles
+- Added spark particles.
+- Spark particles play when a block needs maintenance.
 ## Tools
 ### Wrench
-...
+- Added Wooden, Stone, Copper, Iron, Gold, Diamond and Netherite wrenches.
+- Added crafting recipes for all wrenches.
+- Wrenches are used to perform maintenance on some blocked.
