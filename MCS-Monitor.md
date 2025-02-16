@@ -40,31 +40,12 @@ The recipe requires 2 Copper Wires, 3 White Dye, 1 Display, and 1 Circuit Board.
 # Uses
 - [Mine Chat Server](https://github.com/northwesttrees-gaming/cctvcraft5/wiki/Mine-Chat-Server)
 
-# Future Plans
-## Apps
-### VMail
-An app that the player can access that stores messages to a VMail Server.
-### Doodle
-An ap that allows players to view online apps using URL and mini search engine.
-## Doodle Sites
-### Skillz.GG
-A site that can track your skills for the mod.
-- URL: mctp://skillz.gg
-### Camera.GG
-A site to connect to your cameras remotely.
-- URL: mctp://camera.gg
-### Estate.GG
-A site where players can post their estates.
-- URL: mctp://estate.gg
-### Chunks.GG
-A site that allows you to survey a chunk and check for what resources are located in it.
-- URL: mctp://chunks.gg
-### Freebe.GG
-A site that allows players to give free items to people across the world.
-- URL: mctp://freebe.gg
-### Target.GG
-A site that allows you to use targeting blocks to attack mobs remotely.
-- URL: mctp://target.gg
-### Radars.GG
-This site allows to track entities near sensor blocks which then relay events to a Radar Server
-- URL: mctp://radars.gg
+# Changes
+- ``CCTVCraft 5.0.0``
+  - Added the MCS Monitor.
+  - Added MCS Monitor dyed support.
+  - Added MCS Monitor maintenance support.
+  - Added a new MCS Monitor app called MineChat
+  - Added MCS Monitor password support.
+  - Added MCS Monitor keyboard requirement.
+  - Added MCS Monitor crafting recipe.
