@@ -21,7 +21,7 @@
 - Paint particles spawn when a block is painted.
 - Spark particles play when a block needs maintenance.
 ## Tools
-- Added Wooden, Stone, Copper, Iron, Gold, Diamond and Netherite wrenches.
+- Added Wooden, Stone, Copper, Aluminum, Iron, Gold, Diamond and Netherite wrenches.
 - Added crafting recipes for all wrenches.
 - Added different durability to all wrenches.
 - Wrenches are used to perform maintenance on some blocked.
