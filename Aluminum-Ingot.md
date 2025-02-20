@@ -45,3 +45,9 @@ You gain 0.7 XP when smelting any of these items.
 - [Aluminum Bars](https://github.com/northwesttrees-gaming/cctvcraft5/wiki/Aluminum-Bars)
 - [Aluminum Block](https://github.com/northwesttrees-gaming/cctvcraft5/wiki/Aluminum-Block)
 - [Aluminum Wire](https://github.com/northwesttrees-gaming/cctvcraft5/wiki/Aluminum-Wire)
+
+# Changelog
+- ``CCTVCraft 5.0.0``
+  - Added Aluminum Ingot assets.
+  - Added Aluminum Ingot item.
+  - Added Aluminum Ingot recipes.
