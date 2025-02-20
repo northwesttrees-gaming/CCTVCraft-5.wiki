@@ -13,6 +13,7 @@ Materials are listed below.
 | Stick | c:rods/wooden |
 | Planks | minecraft:wooden_tool_materials |
 | Cobblestone | minecraft:stone_tool_materials |
+| Aluminum | c:ingots/aluminum |
 | Copper | minecraft:copper_tool_materials |
 | Iron | minecraft:iron_tool_materials |
 | Gold | minecraft:gold_tool_materials |
@@ -25,6 +26,7 @@ Materials are listed below.
 | Planks | 59 |
 | Cobblestone | 131 |
 | Copper | 151 |
+| Aluminum | 200 |
 | Iron | 250 |
 | Gold | 32 |
 | Diamond | 1561 |
@@ -36,7 +38,7 @@ Materials are listed below.
 
 # Changes
 - ``CCTVCraft 5.0.0``
-  - Added Wooden, Stone, Copper, Iron, Gold, Diamond and Netherite wrenches.
+  - Added Wooden, Stone, Copper, Aluminum, Iron, Gold, Diamond and Netherite wrenches.
   - Added crafting recipes for all wrenches.
   - Added different durability to all wrenches.
   - Wrenches are used to perform maintenance on some blocked.
