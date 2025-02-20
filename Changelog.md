@@ -31,7 +31,9 @@
 ...
 ## Items
 ### Aluminum Ingot
-...
+- Added Aluminum Ingot assets.
+- Added Aluminum Ingot item.
+- Added Aluminum Ingot recipe.
 ### Aluminum Wire
 - Added Aluminum Wire assets.
 - Added Aluminum Wire item.
