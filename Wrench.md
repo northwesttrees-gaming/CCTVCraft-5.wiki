@@ -32,6 +32,10 @@ Materials are listed below.
 | Diamond | 1561 |
 | Netherite | 2031 |
 
+# Minecraft Tags
+- cctvcraft:tools/wrench
+- minecraft:enchantable/durability
+
 # Uses
 - [MCS Monitor](https://github.com/northwesttrees-gaming/cctvcraft5/wiki/MCS-Monitor)
 - [Mine Chat Server](https://github.com/northwesttrees-gaming/cctvcraft5/wiki/Mine-Chat-Server)
