@@ -33,7 +33,9 @@
 ### Aluminum Ingot
 ...
 ### Aluminum Wire
-...
+- Added Aluminum Wire assets.
+- Added Aluminum Wire item.
+- Added Aluminum Wire recipe.
 ### Chat Chip
 ...
 ### Circuit Board
