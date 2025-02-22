@@ -15,6 +15,7 @@
 - Added item textures for Aluminum Ingot, Aluminum Wire, Chat Chip, Circuit Board, Copper Wire, Display, Empty Circuit Board, and Raw Aluminum.
 - Added item recipes for Aluminum Ingot, Aluminum Wire, Chat Chip, Circuit Board, Copper Wire, Display, Empty Circuit Board, and Raw Aluminum.
 - Added items for Aluminum Ingot, Aluminum Wire, Chat Chip, Circuit Board, Copper Wire, Display, Empty Circuit Board, and Raw Aluminum.
+- Raw Aluminum drops from Aluminum Ore and Deepslate Aluminum Ore.
 ## Particles
 - Added 16 paint particles.
 - Added spark particles.
