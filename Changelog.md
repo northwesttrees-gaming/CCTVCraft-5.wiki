@@ -1,21 +1,19 @@
 # CCTVCraft 5.0.0
 ## Blocks
-- Added the MCS Monitor.
-- Added MCS Monitor dyed support.
-- Added MCS Monitor maintenance support.
+- Added dye support for Mine Chat Server, and MCS Monitors.
+- Added maintenance support for Mine Chat Server, and MCS Monitors.
+- Added blocks for MCS Monitor, Mine Chat Server, and Raw Aluminum Block
+- Added block textures for MCS Monitor, Mine Chat Server, and Raw Aluminum Block
 - Added a new MCS Monitor app called MineChat.
 - Added MCS Monitor password support.
 - Added MCS Monitor keyboard requirement.
-- Added MCS Monitor crafting recipe.
-- Added the Mine Chat Server.
 - Added support for Mine Chat Servers to save NBT data from monitors.
-- Added maintenance requirement for Mine Chat Servers.
-- Added crafting recipe for Mine Chat Servers.
 ## Items
 - Added item textures for Aluminum Ingot, Aluminum Wire, Chat Chip, Circuit Board, Copper Wire, Display, Empty Circuit Board, and Raw Aluminum.
-- Added item recipes for Aluminum Ingot, Aluminum Wire, Chat Chip, Circuit Board, Copper Wire, Display, Empty Circuit Board, and Raw Aluminum.
 - Added items for Aluminum Ingot, Aluminum Wire, Chat Chip, Circuit Board, Copper Wire, Display, Empty Circuit Board, and Raw Aluminum.
 - Raw Aluminum drops from Aluminum Ore and Deepslate Aluminum Ore.
+## Recipes
+- Added crafting recipes for Mine Chat Server, MCS Monitor, Raw Aluminum Block, Aluminum Ingot, Aluminum Wire, Chat Chip, Circuit Board, Copper Wire, Display, Empty Circuit Board, and Raw Aluminum.
 ## Particles
 - Added 16 paint particles.
 - Added spark particles.
