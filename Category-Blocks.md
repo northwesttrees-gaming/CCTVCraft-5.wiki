@@ -4,7 +4,7 @@
 | | Aluminum Bars |
 | | Aluminum Block |
 | | Aluminum Cable |
-| | Aluminum Ore |
+| ![Aluminum Ore](https://raw.githubusercontent.com/northwesttrees-gaming/cctvcraft5/refs/heads/main/wiki/icons/category/page_icon_aluminum_ore.png) | [Aluminum Ore](https://github.com/northwesttrees-gaming/cctvcraft5/wiki/Aluminum-Ore) |
 | | Basic Battery |
 | | Basic Solar Panel |
 | ![MCS Monitor](https://raw.githubusercontent.com/northwesttrees-gaming/cctvcraft5/refs/heads/main/wiki/icons/category/page_icon_mcs_monitor.png) | [MCS Monitor](https://github.com/northwesttrees-gaming/cctvcraft5/wiki/MCS-Monitor) |
