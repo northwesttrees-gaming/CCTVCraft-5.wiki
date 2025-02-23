@@ -46,3 +46,12 @@ The block generates between two times, details are listed below.
 # Uses
 - [Aluminum Ingot](https://github.com/northwesttrees-gaming/cctvcraft5/wiki/Aluminum-Ingot)
 - [Raw Aluminum](https://github.com/northwesttrees-gaming/cctvcraft5/wiki/Raw-Aluminum)
+
+# Changelog
+- ``CCTVCraft 5.0.0``
+  - Added Aluminum Ore
+  - Added Deepslate Aluminum Ore
+  - Added Aluminum Ore features.
+  - Added Aluminum Ore loot tables.
+  - Added fortune and silk touch support to Aluminum Ore.
+  - Added Aluminum Ore generation in the overworld.
