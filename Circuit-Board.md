@@ -17,3 +17,9 @@ The recipe requires 1 Copper Wire, 1 Iron Ingot, and 1 Empty Circuit Board.
 - [Chat Chip](https://github.com/northwesttrees-gaming/cctvcraft5/wiki/Chat-Chip)
 - [Display](https://github.com/northwesttrees-gaming/cctvcraft5/wiki/Display)
 - [Mine Chat Server](https://github.com/northwesttrees-gaming/cctvcraft5/wiki/Mine-Chat-Server)
+
+# Changelog
+- ``CCTVCraft 5.0.0``
+  - Added Circuit Board assets.
+  - Added Circuit Board item.
+  - Added Circuit Board recipe.
