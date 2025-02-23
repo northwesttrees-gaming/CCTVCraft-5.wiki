@@ -14,3 +14,9 @@ The recipe requires 3 Nether Quartz and 3 Wooden Slabs.
 
 # Uses
 - [Circuit Board](https://github.com/northwesttrees-gaming/cctvcraft5/wiki/Circuit-Board)
+
+# Changelog
+- ``CCTVCraft 5.0.0``
+  - Added Empty Circuit Board assets.
+  - Added Empty Circuit Board item.
+  - Added Empty Circuit Board recipe.
