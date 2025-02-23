@@ -13,6 +13,11 @@ The recipe requires 3 Glass Blocks, 2 Iron Ingots, and 1 Circuit Board.
 | Glass Block | c:glass_blocks/colorless |
 | Iron Ingot | c:ingots/iron |
 
-
 # Uses
 - [MCS Monitor](https://github.com/northwesttrees-gaming/cctvcraft5/wiki/MCS-Monitor)
+
+# Changelog
+- ``CCTVCraft 5.0.0``
+  - Added Display assets.
+  - Added Display item.
+  - Added Display recipe.
