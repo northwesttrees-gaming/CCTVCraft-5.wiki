@@ -36,6 +36,11 @@ The block generates between two times, details are listed below.
   - Fortune 2: 1~3
   - Fortune 3: 1~4
 
+# Tags
+| Type | Tag |
+| --- | --- |
+| Block/item | c:ores/aluminum |
+
 # Uses
 - [Aluminum Ingot](https://github.com/northwesttrees-gaming/cctvcraft5/wiki/Aluminum-Ingot)
 - [Raw Aluminum](https://github.com/northwesttrees-gaming/cctvcraft5/wiki/Raw-Aluminum)
