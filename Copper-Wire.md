@@ -16,3 +16,9 @@ The recipe requires 2 Wooden Planks and 1 Copper Ingot.
 - [Chat Chip](https://github.com/northwesttrees-gaming/cctvcraft5/wiki/Chat-Chip)
 - [Circuit Board](https://github.com/northwesttrees-gaming/cctvcraft5/wiki/Circuit-Board)
 - [Mine Chat Server](https://github.com/northwesttrees-gaming/cctvcraft5/wiki/Mine-Chat-Server)
+
+# Changelog
+- ``CCTVCraft 5.0.0``
+  - Added Copper Wire assets.
+  - Added Copper Wire item.
+  - Added Copper Wire recipe.
