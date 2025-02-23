@@ -1,5 +1,7 @@
 # Overview
 Aluminum Ingots are a crafting resource used to craft some blocks and items.  
+  
+[Aluminum Ore](https://github.com/northwesttrees-gaming/cctvcraft5/wiki/Aluminum-Ore) or [Raw Aluminum](https://github.com/northwesttrees-gaming/cctvcraft5/wiki/Raw-Aluminum) can be smelted to make Aluminum Ingots.
 
 # Crafting
 The recipe requires 1 Aluminum Block
