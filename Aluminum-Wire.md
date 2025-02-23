@@ -16,7 +16,6 @@ The recipe requires 2 Wooden Planks and 1 Aluminum Ingot.
 - [Aluminum Cable](https://github.com/northwesttrees-gaming/cctvcraft5/wiki/Aluminum-Cable)
 
 # Changelog
-  
 - ``CCTVCraft 5.0.0``
   - Added Aluminum Wire assets.
   - Added Aluminum Wire item.
