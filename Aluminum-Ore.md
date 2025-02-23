@@ -40,6 +40,8 @@ The block generates between two times, details are listed below.
 | Type | Tag |
 | --- | --- |
 | Block/item | c:ores/aluminum |
+| Block | minecraft:needs_stone_tool |
+| Block | minecraft:minable_picaxe |
 
 # Uses
 - [Aluminum Ingot](https://github.com/northwesttrees-gaming/cctvcraft5/wiki/Aluminum-Ingot)
