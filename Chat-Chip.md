@@ -16,3 +16,9 @@ The recipe requires 2 Copper Wires, 1 Diamond, 1 sign, and 1 Circuit Board.
 
 # Uses
 - [Mine Chat Server](https://github.com/northwesttrees-gaming/cctvcraft5/wiki/Mine-Chat-Server)
+
+# Changelog
+- ``CCTVCraft 5.0.0``
+  - Added Chat Chip assets.
+  - Added Chat Chip item.
+  - Added Chat Chip recipe.
