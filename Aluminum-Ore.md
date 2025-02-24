@@ -10,7 +10,7 @@ The block generates between two times, details are listed below.
 - Ore size around 5.
   - Places stone variation if the block is in the ``minecraft:stone_ore_replaceables`` block tag.
   - Places deeplate variation if the block is in the ``minecraft:deepslate_ore_replaceables`` block tag.
-- 16 tries per chunk.
+- 10 tries per chunk.
 - Random XZ within the chunk.
 - Triangular distribution between Y level -16 and 112.
 - Only in biomes staged with ``minecraft:is_overworld`` biome tag.
@@ -19,7 +19,7 @@ The block generates between two times, details are listed below.
 - Ore size around 10.
   - Places stone variation if the block is in the ``minecraft:stone_ore_replaceables`` block tag.
   - Places deeplate variation if the block is in the ``minecraft:deepslate_ore_replaceables`` block tag.
-- 16 tries per chunk.
+- 10 tries per chunk.
 - Random XZ within the chunk.
 - Triangular distribution between Y level -16 and 112.
 - Only in biomes staged with ``minecraft:is_overworld`` biome tag.
