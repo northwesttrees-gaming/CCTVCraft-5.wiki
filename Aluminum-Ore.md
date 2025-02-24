@@ -14,6 +14,7 @@ The block generates between two times, details are listed below.
 - Random XZ within the chunk.
 - Triangular distribution between Y level -16 and 112.
 - Only in biomes staged with ``minecraft:is_overworld`` biome tag.
+- 25% chance to discard the ore if exposed to air.
 
 ### Large Generation
 - Ore size around 10.
@@ -23,6 +24,7 @@ The block generates between two times, details are listed below.
 - Random XZ within the chunk.
 - Triangular distribution between Y level -16 and 112.
 - Only in biomes staged with ``minecraft:is_overworld`` biome tag.
+- 25% chance to discard the ore if exposed to air.
 
 # Breaking
 - Requires a stone pickaxe or better.
