@@ -7,7 +7,7 @@ It is also possible to mine the block with fortune to obtain Raw Aluminum which 
 The block generates between two times, details are listed below.
 
 ### Normal Generation
-- Ore size around 10.
+- Ore size around 5.
   - Places stone variation if the block is in the ``minecraft:stone_ore_replaceables`` block tag.
   - Places deeplate variation if the block is in the ``minecraft:deepslate_ore_replaceables`` block tag.
 - 16 tries per chunk.
@@ -16,7 +16,7 @@ The block generates between two times, details are listed below.
 - Only in biomes staged with ``minecraft:is_overworld`` biome tag.
 
 ### Large Generation
-- Ore size around 20.
+- Ore size around 10.
   - Places stone variation if the block is in the ``minecraft:stone_ore_replaceables`` block tag.
   - Places deeplate variation if the block is in the ``minecraft:deepslate_ore_replaceables`` block tag.
 - 16 tries per chunk.
