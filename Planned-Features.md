@@ -14,4 +14,4 @@
 - Electrical plug support for monitors
 - MCS Computer
   - Will be required to use monitors.
-- Wiki pages
+- Add/Edit Wiki pages
