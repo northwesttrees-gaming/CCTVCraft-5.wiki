@@ -2,4 +2,4 @@
 | Icon | Page |
 | --- | --- |
 | | Simple Monitor |
-| | Simple Wall Camera |
+| | [Simple Wall Camera](https://github.com/northwesttrees-gaming/cctvcraft5/wiki/Simple-Wall-Camera) |
