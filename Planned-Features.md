@@ -1,17 +1,4 @@
 # 5.0.0 Todo List
-- VB128 Camera
-  - Vary Basic Series (Block Camera)
-- VB256 Camera
-  - Vary Basic Series (Wall Camera)
-- VB512 Camera
-  - Vary Basic Series (Ceiling Camera)
-- Battery Inventory
-  - Place to charge/decharge battery cells.
-- Electrical Plug
-  - A place to link devices without needing wires to connect to them.
-- Wiring Tool
-  - Allows for linking devices to electrical plugs.
-- Electrical plug support for monitors
-- MCS Computer
-  - Will be required to use monitors.
-- Add/Edit Wiki pages
+- Simple Wall Camera
+- Simple Monitor
+- Camera USB
