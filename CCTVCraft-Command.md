@@ -16,3 +16,7 @@ The CCTVCraft command is a command anyone can use. This command has only command
     - ``remove`` - A root command for removing members from your default members list.
       - ``playerName`` - The display name of the member you wish to revoke permission to.
   - ``wiki`` - Gives a link that can open directly to this wiki.
+
+# Members
+Any member in your default members list will be added to new blocks you place in the world that support cctvcraft's membership system.
+Any block with the ``cctvcraft:blocks_with_permissions`` will support the permission system. They also require NBT string variables called ``cctvcraftOwnerUUID`` for the owner's UUID and ``cctvcraftMemberNames`` for the list of allowed members of the block.
