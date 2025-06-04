@@ -1,4 +1,8 @@
 # List of Item Pages
 | Icon | Page |
 | --- | --- |
-| | Simple Keyboard |
+| | Circuit Board |
+| | Display |
+| | EMP Component |
+| | Keyboard |
+| | Lens |
