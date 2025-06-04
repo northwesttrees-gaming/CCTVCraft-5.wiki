@@ -20,3 +20,12 @@ The CCTVCraft command is a command anyone can use. This command has only command
 # Members
 Any member in your default members list will be added to new blocks you place in the world that support cctvcraft's membership system.
 Any block with the ``cctvcraft:blocks_with_permissions`` will support the permission system. They also require NBT string variables called ``cctvcraftOwnerUUID`` for the owner's UUID and ``cctvcraftMemberNames`` for the list of allowed members of the block.
+
+# Changes
+- ``5.0.0``
+  - Added the cctvcraft command.
+  - Added the members subcommand.
+  - Added ways to add, remove, clear, and list default member lists.
+  - Added support for checking the block members list through the ``members list <position> <page>`` command
+  - Added a members help command for general help.
+  - Added support to open the official wiki page through the cctvcraft command.
