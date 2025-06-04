@@ -4,7 +4,7 @@
 - 📚 [Mod Wiki](https://github.com/northwesttrees-gaming/cctvcraft5/wiki)
 - 🧪 [Planned Features](https://github.com/northwesttrees-gaming/cctvcraft5/wiki/Planned-Features)
 - 📁 [Releases](https://github.com/northwesttrees-gaming/cctvcraft5/releases)
-- ⚙️ [Changelogs](https://github.com/northwesttrees-gaming/cctvcraft5/wiki/Changelog)
+- ⚙️ [Changelogs](https://github.com/northwesttrees-gaming/cctvcraft5/wiki/Changelogs)
 # Mod Sites
 - 🔗 [CCTVCraft - Curseforge](https://www.curseforge.com/minecraft/mc-mods/cctvcraft)
 - 🔗 [CCTVCraft - MCreator](https://mcreator.net/modification/61192/cctv-craft)
