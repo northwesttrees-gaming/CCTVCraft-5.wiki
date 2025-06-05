@@ -29,10 +29,10 @@ Cameras will display the state of the monitor, and a red light will appear if th
 
 ``Full Breakdown``:
 - ``x6`` Cobblestone
+- ``x4`` Redstone Dust
 - ``x3`` Iron Nuggets
 - ``x3`` Iron Ingots
 - ``x2`` Glass Blocks
-- ``x4`` Redstone Dust
 - ``x1`` Nether Quartz
 
 ### Recipe Tags
