@@ -19,3 +19,15 @@
 | --- | --- | --- |
 | Copper Ingots | c | ingots/copper |
 | EMP Component | cctvcraft | components/emp |
+
+# Changes
+- ``5.0.0``
+  - Added Copper Jammer
+  - Copper Jammers disrupt camera connections to Monitors
+  - Copper Jammers will oxidize over time.
+  - Using an Axe on a weathered, exposed or oxidized copper jammer will repair it.
+  - Copper Jammers have a radius of 64 blocks.
+  - Exposed Copper Jammers have a radius of 32 blocks.
+  - Weathered Copper Jammers have a radius of 16 blocks.
+  - Oxidized copper Jammers do not disrupt cameras.
+  - Copper Jammers can be toggled on and off.
