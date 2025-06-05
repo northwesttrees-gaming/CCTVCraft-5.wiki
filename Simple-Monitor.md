@@ -11,7 +11,7 @@ To turn on the monitor, a keyboard must first be added to the monitor. Once adde
 Some apps require monitor and/or device permissions to use. One example is to add a camera; the camera must be owned by the same person, or the person must have permission to monitor the camera they are connecting to. Viewing a camera also requires permission for both the monitor and the camera. Permission can be for members or as owners and just requires the player to have access to the device.
 
 # Apps and Menus
-There are a few apps and menus that make up the monitor. Main ones being Desktop, Drive and Camera apps.
+There are a few apps and menus that make up the monitor. Main ones being Desktop, Drive and Camera apps. Many apps have an X button on the top right of the window, which can return the player to the desktop menu.
 
 ## Desktop
 The desktop app allows you to select apps directly from the start-up screen without much hassle. It also has an IO button to turn off the monitor.
