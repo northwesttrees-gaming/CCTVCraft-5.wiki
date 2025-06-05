@@ -10,6 +10,9 @@ To turn on the monitor, a keyboard must first be added to the monitor. Once adde
 ## Permisions
 Some apps require monitor and/or device permissions to use. One example is to add a camera; the camera must be owned by the same person, or the person must have permission to monitor the camera they are connecting to. Viewing a camera also requires permission for both the monitor and the camera. Permission can be for members or as owners and just requires the player to have access to the device.
 
+## Breaking
+Breaking a Simple Monitor without a keyboard will only drop the monitor. If the keyboard is attached, it will drop the keyboard as well as the monitor. Depending on the colour of the monitor, the correct monitor colour will be dropped for the block broken. It also requires a stone pickaxe or better to break the block. Breaking this block also takes some time to break, so it's recommended to have an Iron or better tool to break the block.
+
 # Apps and Menus
 There are a few apps and menus that make up the monitor. Main ones being Desktop, Drive and Camera apps. Many apps have an X button on the top right of the window, which can return the player to the desktop menu.
 
