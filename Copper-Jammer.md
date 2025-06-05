@@ -20,6 +20,9 @@
 | Copper Ingots | c | ingots/copper |
 | EMP Component | cctvcraft | components/emp |
 
+# Videos
+- Coming Soon!
+
 # Changes
 - ``5.0.0``
   - Added Copper Jammer
