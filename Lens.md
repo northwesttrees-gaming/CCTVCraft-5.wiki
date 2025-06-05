@@ -5,7 +5,7 @@ The lens item is a component used to craft devices that have visual components, 
 ## Crafting
 ![Lens](https://raw.githubusercontent.com/northwesttrees-gaming/cctvcraft5/refs/heads/main/wiki/recipes/crafting/lens.png)
 ### Required Resource
-``Copper Jammer``:
+``Lens``:
 - ``x2`` Glass Blocks
 - ``x1`` Iron Ingot
 
