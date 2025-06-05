@@ -47,7 +47,7 @@ To view an added camera, ensure that the add and remove modes are not outlined; 
 - ``x3`` Iron Nuggets
 - ``x2`` Iron Ingot
 - ``x1`` Redstone Dust
-- ``x1`` Display
+- ``x1`` [Display](https://github.com/northwesttrees-gaming/cctvcraft5/wiki/Display)
 
 ``Full Breakdown``:
 - ``x5`` Iron Nuggets
