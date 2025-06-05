@@ -38,9 +38,4 @@ The Display is an item used in recipes as a resource for things that have screen
 
 # Changes
 - ``5.0.0``
-  - Added Simple Monitor
-  - Simple Monitor has its UI.
-  - Simple Monitor has a Camera and a drive app.
-  - The Simple Monitor can be dyed.
-  - The Simple Monitor can be toggled on and off.
-  - The Simple Monitor requires a keyboard to be added.
+  - Added a Display for monitor recipes.
