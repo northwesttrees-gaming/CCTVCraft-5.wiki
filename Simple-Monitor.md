@@ -2,7 +2,7 @@
 The Simple Monitor is a block that has many uses. The block can be used to view cameras, though they support apps which CCTVCraft will expand on with updates. See below for what apps are supported right now.
 
 ## Keyboard
-The monitor requires a keyboard to be added to the block. This will add mesh to the monitor, which looks like a keyboard. This will then allow players to turn on the monitor once it has been added.
+The monitor requires a [keyboard](https://github.com/northwesttrees-gaming/cctvcraft5/wiki/Keyboard) to be added to the block. This will add mesh to the monitor, which looks like a keyboard. This will then allow players to turn on the monitor once it has been added.
 
 ## Turning On/Off
 To turn on the monitor, a keyboard must first be added to the monitor. Once added, right-clicking on the monitor will turn the monitor on. To turn the monitor off, it is possible to open the monitor UI and press the IO button on the task bar to turn off and close the monitor screen. It is also possible to press ESC while viewing the monitor screen to exit the monitor while leaving the monitor on.
