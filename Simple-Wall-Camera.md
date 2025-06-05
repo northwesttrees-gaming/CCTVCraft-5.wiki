@@ -20,7 +20,7 @@ Cameras will display the state of the monitor, and a red light will appear if th
 ## Crafting
 ![Simple Wall Camera](https://raw.githubusercontent.com/northwesttrees-gaming/cctvcraft5/refs/heads/main/wiki/recipes/crafting/simple_wall_camera.png)
 ### Required Resource
-``Copper Jammer``:
+``Simple Wall Camera``:
 - ``x3`` Iron Nuggets
 - ``x2`` Iron Ingots
 - ``x2`` Redstone Dust
