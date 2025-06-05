@@ -22,6 +22,9 @@ The lens item is a component used to craft devices that have visual components, 
 # Videos
 - Coming Soon!
 
+# Uses
+- [Simple Wall Camera](https://github.com/northwesttrees-gaming/cctvcraft5/wiki/Simple-Wall-Camera)
+
 # Changes
 - ``5.0.0``
   - Added a Lens for camera recipes.
