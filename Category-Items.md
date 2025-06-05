@@ -1,8 +1,8 @@
 # List of Item Pages
 | Icon | Page |
 | --- | --- |
-| | Circuit Board |
-| | Display |
-| | EMP Component |
-| | Keyboard |
-| | Lens |
+| ![Circuit Board](https://raw.githubusercontent.com/northwesttrees-gaming/cctvcraft5/refs/heads/main/wiki/category/pages/items/circuit_board.png) | Circuit Board |
+| ![Display](https://raw.githubusercontent.com/northwesttrees-gaming/cctvcraft5/refs/heads/main/wiki/category/pages/items/display.png) | Display |
+| ![EMP Component](https://raw.githubusercontent.com/northwesttrees-gaming/cctvcraft5/refs/heads/main/wiki/category/pages/items/emp_component.png) | EMP Component |
+| ![Keyboard](https://raw.githubusercontent.com/northwesttrees-gaming/cctvcraft5/refs/heads/main/wiki/category/pages/items/keyboard.png) | Keyboard |
+| ![Lens](https://raw.githubusercontent.com/northwesttrees-gaming/cctvcraft5/refs/heads/main/wiki/category/pages/items/lens.png) | Lens |
