@@ -25,7 +25,7 @@ Cameras will display the state of the monitor, and a red light will appear if th
 - ``x2`` Iron Ingots
 - ``x2`` Redstone Dust
 - ``x1`` Observer 
-- ``x1`` [Lens](https://github.com/northwesttrees-gaming/cctvcraft5/wiki/Len)
+- ``x1`` [Lens](https://github.com/northwesttrees-gaming/cctvcraft5/wiki/Lens)
 
 ``Full Breakdown``:
 - ``x6`` Cobblestone
@@ -34,7 +34,6 @@ Cameras will display the state of the monitor, and a red light will appear if th
 - ``x2`` Glass Blocks
 - ``x4`` Redstone Dust
 - ``x1`` Nether Quartz
-- ``x1`` Lens
 
 ### Recipe Tags
 | Item | Namespace | Tag |
