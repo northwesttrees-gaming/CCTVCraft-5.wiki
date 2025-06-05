@@ -45,7 +45,9 @@ Cameras will display the state of the monitor, and a red light will appear if th
 | Observer | cctvcraft | components/observer |
 
 # Videos
-- Coming Soon!
+| [![Tutorial Video](https://raw.githubusercontent.com/northwesttrees-gaming/cctvcraft5/refs/heads/main/wiki/pages/videos/thumbnial_cctvcraft_5_0_0_video_2.png)](https://youtu.be/6BKhFS49KYI) |
+| --- |
+| CCTVCraft 5.0.0 - Update Video - Part 2 |
 
 # Changes
 - ``5.0.0``
