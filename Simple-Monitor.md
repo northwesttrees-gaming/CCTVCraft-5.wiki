@@ -69,7 +69,7 @@ To view an added camera, ensure that the add and remove modes are not outlined; 
 | Iron Nugget | c | nuggets/iron |
 
 # Videos
-| ``Coming Soon`` |
+| [![Tutorial Video](https://raw.githubusercontent.com/northwesttrees-gaming/cctvcraft5/refs/heads/main/wiki/pages/videos/thumbnial_cctvcraft_5_0_0_video_1.png)](https://youtu.be/jcb6ZIBcdEY) |
 | --- |
 | CCTVCraft 5.0.0 - Update Video - Part 1 |
 
