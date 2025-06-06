@@ -21,7 +21,7 @@ Breaking a Copper Jammer requires a stone pickaxe or better. When the block is d
 ### Required Resource
 ``Copper Jammer``:
 - ``x5`` Copper Ingots
-- ``x1`` EMP Component
+- ``x1`` [EMP Component](https://github.com/northwesttrees-gaming/cctvcraft5/wiki/EMP-Component)
 
 ``Full Breakdown``:
 - ``x5`` Copper Ingots
