@@ -27,14 +27,14 @@ Breaking a Simple Wall Camera requires a stone pickaxe or better. Depending on t
 - ``x3`` Iron Nuggets
 - ``x2`` Iron Ingots
 - ``x2`` Redstone Dust
-- ``x1`` Observer 
 - ``x1`` [Lens](https://github.com/northwesttrees-gaming/cctvcraft5/wiki/Lens)
+- ``x1`` Observer 
 
 ``Full Breakdown``:
 - ``x6`` Cobblestone
 - ``x4`` Redstone Dust
-- ``x3`` Iron Nuggets
 - ``x3`` Iron Ingots
+- ``x3`` Iron Nuggets
 - ``x2`` Glass Blocks
 - ``x1`` Nether Quartz
 
@@ -43,9 +43,9 @@ Breaking a Simple Wall Camera requires a stone pickaxe or better. Depending on t
 | --- | --- | --- |
 | Iron Ingots | c | ingots/iron |
 | Iron Nuggets | c | nuggets/iron |
-| Redstone Dust | c | dusts/redstone |
 | Lens | cctvcraft | components/lens |
 | Observer | cctvcraft | components/observer |
+| Redstone Dust | c | dusts/redstone |
 
 # Videos
 | [![Tutorial Video](https://raw.githubusercontent.com/northwesttrees-gaming/cctvcraft5/refs/heads/main/wiki/pages/videos/thumbnial_cctvcraft_5_0_0_video_2.png)](https://youtu.be/6BKhFS49KYI) |
