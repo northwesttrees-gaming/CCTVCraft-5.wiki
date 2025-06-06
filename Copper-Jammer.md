@@ -41,7 +41,9 @@ Breaking a Copper Jammer requires a stone pickaxe or better. When the block is d
 - [Simple Wall Camera](https://github.com/northwesttrees-gaming/cctvcraft5/wiki/Simple-Wall-Camera)
 
 # Videos
-- Coming Soon!
+| ``Comming Soon`` |
+| --- |
+| CCTVCraft 5.0.0 - Update Video - Part 3 |
 
 # Changes
 - ``5.0.0``
