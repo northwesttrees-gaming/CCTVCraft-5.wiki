@@ -32,7 +32,7 @@ The Display is an item used in recipes as a resource for things that have screen
 - [Simple Monitor](https://github.com/northwesttrees-gaming/cctvcraft5/wiki/Simple-Monitor)
 
 # Videos
-| ``Coming Soon`` |
+| [![Tutorial Video](https://raw.githubusercontent.com/northwesttrees-gaming/cctvcraft5/refs/heads/main/wiki/pages/videos/thumbnial_cctvcraft_5_0_0_video_1.png)](https://youtu.be/jcb6ZIBcdEY) |
 | --- |
 | CCTVCraft 5.0.0 - Update Video - Part 1 |
 
