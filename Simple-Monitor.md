@@ -49,24 +49,24 @@ To view an added camera, ensure that the add and remove modes are not outlined; 
 ``Simple Monitor``:
 - ``x3`` Iron Nuggets
 - ``x2`` Iron Ingot
-- ``x1`` Redstone Dust
 - ``x1`` [Display](https://github.com/northwesttrees-gaming/cctvcraft5/wiki/Display)
+- ``x1`` Redstone Dust
 
 ``Full Breakdown``:
 - ``x5`` Iron Nuggets
+- ``x3`` Iron Ingot
 - ``x3`` Nether Quartz
 - ``x2`` Glowstone Dust
 - ``x2`` Redstone Dust
-- ``x3`` Iron Ingot
 
 ### Recipe Tags
 | Item | Namespace | Tag |
 | --- | --- | --- |
-| Nether Quartz | c | gems/quartz |
 | Glowstone Dust | c | dusts/glowstone |
-| Redstone Dust | c | dusts/redstone |
 | Iron Ingot | c | ingots/iron |
 | Iron Nugget | c | nuggets/iron |
+| Nether Quartz | c | gems/quartz |
+| Redstone Dust | c | dusts/redstone |
 
 # Videos
 | [![Tutorial Video](https://raw.githubusercontent.com/northwesttrees-gaming/cctvcraft5/refs/heads/main/wiki/pages/videos/thumbnial_cctvcraft_5_0_0_video_1.png)](https://youtu.be/jcb6ZIBcdEY) |
