@@ -37,6 +37,9 @@ Breaking a Copper Jammer requires a stone pickaxe or better. When the block is d
 | Copper Ingots | c | ingots/copper |
 | EMP Component | cctvcraft | components/emp |
 
+# Uses
+- [Simple Wall Camera](https://github.com/northwesttrees-gaming/cctvcraft5/wiki/Simple-Wall-Camera)
+
 # Videos
 - Coming Soon!
 
