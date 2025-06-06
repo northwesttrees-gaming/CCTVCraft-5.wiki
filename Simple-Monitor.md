@@ -26,7 +26,7 @@ The drive app allows you to place a USB drive into the drive slot, which contain
 The Simple Monitor has support for 4 cameras. It is also possible to remotely turn on and off the cameras as well as see the camera's current status. There are also two actions for the camera app.
 
 ### Adding A Camera
-1. To add a camera, the Camera USB must contain data about the camera.
+1. To add a camera, the [Camera USB](https://github.com/northwesttrees-gaming/cctvcraft5/wiki/Camera-USB) must contain data about the camera.
 2. The camera on the USB must be in the same dimensions as the monitor.
 3. The Camera USB must be in the slot in the drive app.
 4. Enable the add camera mode using the + button, which will outline the button.
