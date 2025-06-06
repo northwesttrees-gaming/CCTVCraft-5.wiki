@@ -9,27 +9,26 @@ The Keyboard is an item used as an upgrade for monitors. Right-clicking on a Sim
 - ``x3`` Iron Ingot
 - ``x2`` Iron Nuggets
 - ``x2`` Redstone Dust
-- ``x1`` Stone Button
 - ``x1`` [Circuit Board](https://github.com/northwesttrees-gaming/cctvcraft5/wiki/Circuit-Board)
-
+- ``x1`` Stone Button
 
 ``Full Breakdown``:
 - ``x5`` Iron Ingots
 - ``x3`` Redstone Dusts
-- ``x2`` Iron Nuggets
 - ``x2`` Copper Ingots
-- ``x1`` Stone
-- ``x1`` Nether Quartz
+- ``x2`` Iron Nuggets
 - ``x1`` Glass Pane
+- ``x1`` Nether Quartz
+- ``x1`` Stone
 
 ### Recipe Tags
 | Item | Namespace | Tag |
 | --- | --- | --- |
+| Circuit Board | cctvcraft | components/circuit_board |
 | Iron Ingot | c | ingots/iron |
 | Iron Nugget | c | nuggets/iron |
 | Redstone Dust | c | dusts/redstone |
 | Stone Button | cctvcraft | components/button |
-| Circuit Board | cctvcraft | components/circuit_board |
 
 # Uses
 - [Simple Monitor](https://github.com/northwesttrees-gaming/cctvcraft5/wiki/Simple-Monitor)
