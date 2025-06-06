@@ -8,7 +8,7 @@ Jammer blocks can disrupt the connection of the monitor to the camera when jamme
 Right-clicking on the block with an empty main hand will toggle the block on or off so long as the player is the owner or a member of the block. It is not possible to toggle the block on or off if the camera is being jammed.
 
 ## Linking To Monitors
-The owner or member of the camera can right-click on a camera while the camera is in the on state with a Camera USB to save the camera data to the Camera USB. The Camera USB can then be added to the drive app on the monitor and linked to a camera slot using the add function of the camera app. It is only possible to link cameras in the same world as the monitor to which they're being added.
+The owner or member of the camera can right-click on a camera while the camera is in the on state with a [Camera USB](https://github.com/northwesttrees-gaming/cctvcraft5/wiki/Camera-USB) to save the camera data to the Camera USB. The Camera USB can then be added to the drive app on the monitor and linked to a camera slot using the add function of the camera app. It is only possible to link cameras in the same world as the monitor to which they're being added.
 
 ## Camera Mode
 When the player is in camera mode viewing the camera, the player can change the rotation of the camera by clicking A to rotate left or D to rotate right. Pressing Q will leave the camera mode and return to the monitor's camera app. The camera also displays the rotation using blockstates in real time where the player is pointing the camera.
