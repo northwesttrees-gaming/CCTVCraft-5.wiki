@@ -27,8 +27,8 @@ Breaking a Copper Jammer requires a stone pickaxe or better. When the block is d
 - ``x5`` Copper Ingots
 - ``x2`` Iron Ingots
 - ``x2`` Iron Nuggets
-- ``x2`` Redstone Dust
 - ``x2`` Nether Quartz
+- ``x2`` Redstone Dust
 - ``x1`` Ender Pearl
 
 ### Recipe Tags
