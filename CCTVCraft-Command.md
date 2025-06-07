@@ -21,6 +21,9 @@ The CCTVCraft command is a command anyone can use. This command has only command
 Any member in your default members list will be added to new blocks you place in the world that support cctvcraft's membership system.
 Any block with the ``cctvcraft:blocks_with_permissions`` will support the permission system. They also require NBT string variables called ``cctvcraftOwnerUUID`` for the owner's UUID and ``cctvcraftMemberNames`` for the list of allowed members of the block.
 
+### Permission USB
+It is also possible to change the block's permission after the block has been placed using a [Permission USB](https://github.com/northwesttrees-gaming/cctvcraft5/wiki/Permission-USB). This allows you to manage permissions without needing to replace the block down.
+
 # Changes
 - ``5.0.0``
   - Added the cctvcraft command.
