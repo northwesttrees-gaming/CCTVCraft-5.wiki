@@ -22,3 +22,5 @@
 - Permission USB will now only open for the owner of the block.
 ### Fixes
 - Removed some print messages from testing the Permission USB GUI.
+### Known Issues
+- Porting from Forge to NeoForge will break NBT variables. Blocks can be broken and placed to update them. Items require to be remade.
