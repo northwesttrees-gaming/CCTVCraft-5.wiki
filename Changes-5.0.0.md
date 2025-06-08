@@ -2,6 +2,7 @@
 - CCTVCraft Version: ``5.0.0``
 - API Version: ``Minecraft Forge (1.20.1)``
 - Minecraft Version: ``1.20.1``
+- MCreator Version: ``2024.4``
 
 # 📌 Changes
 ## CCTVCraft 5.0.0
