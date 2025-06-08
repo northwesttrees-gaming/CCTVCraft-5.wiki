@@ -20,6 +20,8 @@
 - Added a clear button to the Permission USB UI.
 - Permission USB buttons will not show for non-block owners.
 - Permission USB will now only open for the owner of the block.
+### Assets
+- Renamed some monitor ui textures.
 ### Fixes
 - Removed some print messages from testing the Permission USB GUI.
 ### Known Issues
