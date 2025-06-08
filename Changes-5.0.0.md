@@ -4,6 +4,7 @@
 - Minecraft Version: ``1.20.1``
 
 # 📌 Changes
+## CCTVCraft 5.0.0
 ### Blocks
 - Added camera block called Simple Wall Camera
 - Simple Wall Cameras can be dyed.
@@ -57,3 +58,7 @@
 - CCTVCraft 4.x is now discontinued from development due to Game changes that broke several features in Minecraft 1.20.x
 - We suggest making a new world to use CCTVCraft 5.x when migrating from CCTVCraft 4.x
 - Version 5.0.0 will be the only supported version for Minecraft Forge. We will be porting to NeoForge in the next update!
+
+## CCTVCraft 5.0.1
+### Fixes
+- Fixed a message that spammed the console/logs when a player views the camera.
