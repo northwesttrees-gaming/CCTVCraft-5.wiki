@@ -16,7 +16,6 @@
 ### UI
 - Removed the Permission USB UI remove members checkbox.
 - Added an add button to the Permission USB UI.
-- Added a list button to the Permission USB UI.
 - Added a remove button to the Permission USB UI.
 - Added a clear button to the Permission USB UI.
 ### Fixes
