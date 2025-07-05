@@ -6,13 +6,13 @@
 - CCTVCraft Version: ``5.1.X``
 - API Version: ``Minecraft Forge (1.21.1)``
 - Minecraft Version: ``1.21.1``
-- MCreator Version: ``2025.1``
+- MCreator Version: ``2025.2``
 
 # 📌 Changes
 ## CCTVCraft 5.1.0
 ### API and Development
 - Ported to NeoForge 1.21.1
-- Ported to MCreator 2025.1
+- Ported to MCreator 2025.2
 ### UI
 - Removed the Permission USB UI remove members checkbox.
 - Added an add button to the Permission USB UI.
