@@ -1,3 +1,19 @@
 # 5.1.0 Todo List
 - Porting to NeoForge 1.21.1
+- CCTVCraft Advancements
+- Pinlock
+- Pinlockable Doors
+  - Doors that can be linked to a pinlock.
+- Pinlockable Chest
+  - Chests that can be lined to a pinlock.
+- Pinlockable Gates
+  - Gates that can be linked to a pinlock.
+- 1x2 Glass Windows
+  - Supports Pinlock
+  - Can be opened/closed
+  - When the block is open, the bottom part has no collision.
+- 1x2 Barred Windows
+  - Supports Pinlock
+  - Can be opened/closed
+  - When the block is open, the bottom part has no collision.
 - Even more features!
