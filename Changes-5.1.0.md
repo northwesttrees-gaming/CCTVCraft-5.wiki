@@ -17,8 +17,7 @@
 - Renamed some monitor ui textures.
 ### Blocks
 - Added a new block called Iron Pinlock.
-- Added a new block called Secure Iron Door.
-- Added a new block called Secure Oak Door.
+- Added new secure doors for Iron, Oak, Spruce, Birch, and Jungle.
 ### Items
 - Added a new item called Link USB.
 ### UI
