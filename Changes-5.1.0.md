@@ -13,15 +13,29 @@
 ### API and Development
 - Ported to NeoForge 1.21.1
 - Ported to MCreator 2025.2
+### Assets
+- Renamed some monitor ui textures.
+### Blocks
+- Added a new block called Iron Pinlock.
+- Added a new block called Secure Iron Door.
+- Added a new block called Secure Oak Door.
+### Items
+- Added a new item called Link USB.
 ### UI
 - Removed the Permission USB UI remove members checkbox.
+- Added Iron Pinlock UI
 - Added an add button to the Permission USB UI.
 - Added a remove button to the Permission USB UI.
 - Added a clear button to the Permission USB UI.
 - Permission USB buttons will not show for non-block owners.
 - Permission USB will now only open for the owner of the block.
-### Assets
-- Renamed some monitor ui textures.
+### Misc
+- Recipes will now unlock when collecting critical components for crafting them.
+- Pinlock buttons play animations when the buttons in the UI are pressed.
+- Pinlocks have a default pin code of 5555.
+- The owner of the block can change the Pinlock pin codes. 
+- To change the PIN code type 0000, then type the new PIN code.
+- Link USBs are used to pass data between blocks.
 ### Fixes
 - Removed some print messages from testing the Permission USB GUI.
 ### Known Issues
