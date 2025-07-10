@@ -17,7 +17,7 @@
 - Renamed some monitor ui textures.
 ### Blocks
 - Added a new block called Iron Pinlock.
-- Added new secure doors for Iron, Oak, Spruce, Birch, and Jungle.
+- Added new secure doors for Iron, Oak, Spruce, Birch, Jungle, Acacia, Dark Oak, Mangrove, Cherry, Bamboo, Crimson, Warped, Copper, Exposed Copper, Weathered Copper, and Oxidized Copper.
 ### Items
 - Added a new item called Link USB.
 ### UI
@@ -35,6 +35,7 @@
 - The owner of the block can change the Pinlock pin codes. 
 - To change the PIN code type 0000, then type the new PIN code.
 - Link USBs are used to pass data between blocks.
+- Secure Copper Doors can be crafted with both waxed and non-waxed variations of copper doors.
 ### Fixes
 - Removed some print messages from testing the Permission USB GUI.
 ### Known Issues
