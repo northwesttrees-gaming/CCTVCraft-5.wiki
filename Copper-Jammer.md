@@ -4,7 +4,9 @@ The Copper Jammer block is used to disrupt camera connections, temporarily turni
 ## Oxidization
 Copper Jammers, over time, will oxidize. This impacts the range, cutting the range in half each time it weathers. The effects can be reversed by right-clicking on the block with any axe. 
   
-Oxidization time depends on the block stage of oxidation. Copper Jammers have the most resistance, taking 72000 game ticks or 3 days without sleeping to change to the exposed stage. The exposed stage has 48000 ticks or 2 days without sleeping, The weathered stage has 24000 ticks without sleeping. And the oxidized version will not progress.
+***In version 5.1***, the oxization system was overhauled to use a point system. Copper blocks in CCTVCraft use this new system, which is explained on [this wiki page](https://github.com/northwesttrees-gaming/cctvcraft5/wiki/Oxidization-System).
+
+***In version 5.0***, the oxidization time depends on the block stage of oxidation. Copper Jammers have the most resistance, taking 72000 game ticks or 3 days without sleeping to change to the exposed stage. The exposed stage has 48000 ticks or 2 days without sleeping. The weathered stage has 24000 ticks without sleeping. And the oxidized version will not progress.
 
 ## Jamming Distance
 As mentioned above, the oxidation stage will impact the radius that the jammer can disable cameras. Copper Jammers have a radius of 64 blocks. Exposed Copper Jammers have a radius of 32 blocks. Weathered Copper Jammers have a radius of 16 blocks, and Oxidized Copper Jammers have a radius of 0 blocks.
