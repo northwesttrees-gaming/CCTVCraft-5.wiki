@@ -16,8 +16,11 @@
 ### Assets
 - Renamed some monitor ui textures.
 ### Blocks
+- Mod Copper block types now oxidize using a more complex system.
 - Added a new block called Iron Pinlock.
 - Added new secure doors for Iron, Oak, Spruce, Birch, Jungle, Acacia, Dark Oak, Mangrove, Cherry, Bamboo, Crimson, Warped, Copper, Exposed Copper, Weathered Copper, and Oxidized Copper.
+- Added new secure hatches for Iron, Oak, Spruce, Birch, Jungle, Acacia, Dark Oak, Mangrove, and Cherry.
+- More Hatch variants coming soon!
 ### Items
 - Added a new item called Link USB.
 ### UI
