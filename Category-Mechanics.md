@@ -1,4 +1,4 @@
 # List Of Mechanics
 | Page | Build |
 | --- | --- |
-| [Copper Oxidization] | 5.1.0 and up |
+| [Oxidization System](https://github.com/northwesttrees-gaming/cctvcraft5/wiki/Oxidization-System) | 5.1.0 and up |
