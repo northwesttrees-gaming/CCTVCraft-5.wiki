@@ -12,4 +12,26 @@
   - Bypass tool for secure blocks.
 - [x] Link USB
   - A tool that can link a device to another device.
+# 5.2.0 Todo List
+- [ ] Agribot
+  - Tends to crops on farmland.
+- [ ] Bot Chaging Station
+  - Provides bots with energy to perform their tasks.
+- [ ] Solar Panel
+  - Provides a source of energy through the sun.
+- [ ] Battery
+  - Provides a source of energy storage and distribution.
+- [ ] Sugarcane Crop
+  - A crop that grows on farmland.
+- [ ] Pumpkin Crop
+  - A crop that grows on farmland.
+- [ ] Mellon Crop
+  - A crop that grows on farmland.
+- [ ] Cocoa Crop
+  - A crop that grows on farmland.
+- [ ] Brown Mushroom Crop
+  - A crop that grows on farmland.
+- [ ] Red Mushroom Crop
+  - A crop that grows on farmland.
+# Future Versions
 - Even more features!
