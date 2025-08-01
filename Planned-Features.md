@@ -1,15 +1,15 @@
 # 5.1.0 Todo List
-- Porting to NeoForge 1.21.1
-- CCTVCraft Advancements
-- Iron Pinlock
-- Secure Doors
+- [x] Porting to NeoForge 1.21.1
+- [ ] CCTVCraft Advancements
+- [x] Iron Pinlock
+- [x] Secure Doors
   - Doors that can be linked to a pinlock.
-- Secure Hatches
+- [ ] Secure Hatches
   - Hatches that combine stairs with trapdoors that can be linked to pinlocks.
-- Secure Safes
+- [ ] Secure Safes
   - Storage blocks that can be linked to pinlocks.
-- Lockpicking
+- [ ] Lockpicking
   - Bypass tool for secure blocks.
-- Link USB
+- [x] Link USB
   - A tool that can link a device to another device.
 - Even more features!
