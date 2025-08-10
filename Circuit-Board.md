@@ -33,6 +33,7 @@ The Circuit Board is a recipe item used in many tech devices that require some k
 
 # Uses
 - [Camera USB](https://github.com/northwesttrees-gaming/cctvcraft5/wiki/Camera-USB)
+- [Iron Pinlock](https://github.com/northwesttrees-gaming/cctvcraft5/wiki/Iron-Pinlock)
 - [Keyboard](https://github.com/northwesttrees-gaming/cctvcraft5/wiki/Keyboard)
 - [Permission USB](https://github.com/northwesttrees-gaming/cctvcraft5/wiki/Permission-USB)
 
