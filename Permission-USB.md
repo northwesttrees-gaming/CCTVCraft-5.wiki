@@ -39,6 +39,10 @@ Below is a list of supported blocks for this tool.
 | Circuit Board | cctvcraft | components/circuit_board |
 
 # Uses
+- [Iron Pinlock](https://github.com/northwesttrees-gaming/cctvcraft5/wiki/Iron-Pinlock)
+- [Secure Door](https://github.com/northwesttrees-gaming/cctvcraft5/wiki/Secure-Door)
+- [Secure Hatch](https://github.com/northwesttrees-gaming/cctvcraft5/wiki/Secure-Hatch)
+- [Secure Safe](https://github.com/northwesttrees-gaming/cctvcraft5/wiki/Secure-Safe)
 - [Simple Monitor](https://github.com/northwesttrees-gaming/cctvcraft5/wiki/Simple-Monitor)
 - [Simple Wall Camera](https://github.com/northwesttrees-gaming/cctvcraft5/wiki/Simple-Wall-Camera)
 
