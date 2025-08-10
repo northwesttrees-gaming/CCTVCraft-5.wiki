@@ -90,7 +90,9 @@ After a block has been placed, its permissions can be modified using a Permissio
 
 # Uses
 - [Iron Pinlock](https://github.com/northwesttrees-gaming/cctvcraft5/wiki/Iron-Pinlock)
+- [Link USB](https://github.com/northwesttrees-gaming/cctvcraft5/wiki/Link-USB)
 - [Lockpicks](https://github.com/northwesttrees-gaming/cctvcraft5/wiki/Lockpicks)
+- [Permission USB](https://github.com/northwesttrees-gaming/cctvcraft5/wiki/Permission-USB)
 
 # Videos
 | Coming Soon! |
