@@ -57,7 +57,9 @@ The owner of the block can change the pincode by first entering 0000, then enter
 | Iron Ingots | c | ingots/iron |
 
 # Uses
+- [Link USB](https://github.com/northwesttrees-gaming/cctvcraft5/wiki/Link-USB)
 - [Lockpicks](https://github.com/northwesttrees-gaming/cctvcraft5/wiki/Lockpicks)
+- [Permission USB](https://github.com/northwesttrees-gaming/cctvcraft5/wiki/Permission-USB)
 - [Secure Door](https://github.com/northwesttrees-gaming/cctvcraft5/wiki/Secure-Door)
 - [Secure Hatch](https://github.com/northwesttrees-gaming/cctvcraft5/wiki/Secure-Hatch)
 - [Secure Safe](https://github.com/northwesttrees-gaming/cctvcraft5/wiki/Secure-Safe)
