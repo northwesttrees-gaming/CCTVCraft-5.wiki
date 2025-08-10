@@ -36,6 +36,9 @@ The Circuit Board is a recipe item used in many tech devices that require some k
 - [Iron Pinlock](https://github.com/northwesttrees-gaming/cctvcraft5/wiki/Iron-Pinlock)
 - [Keyboard](https://github.com/northwesttrees-gaming/cctvcraft5/wiki/Keyboard)
 - [Permission USB](https://github.com/northwesttrees-gaming/cctvcraft5/wiki/Permission-USB)
+- [Secure Door](https://github.com/northwesttrees-gaming/cctvcraft5/wiki/Secure-Door)
+- [Secure Hatch](https://github.com/northwesttrees-gaming/cctvcraft5/wiki/Secure-Hatch)
+- [Secure Safe](https://github.com/northwesttrees-gaming/cctvcraft5/wiki/Secure-Safe)
 
 # Videos
 | [![Tutorial Video](https://raw.githubusercontent.com/northwesttrees-gaming/cctvcraft5/refs/heads/main/wiki/pages/videos/thumbnial_cctvcraft_5_0_0_video_1.png)](https://youtu.be/jcb6ZIBcdEY) |
