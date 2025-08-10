@@ -29,6 +29,7 @@ The Display is an item used in recipes as a resource for things that have screen
 | Redstone Dust | c | dusts/redstone |
 
 # Uses
+- [Iron Pinlock](https://github.com/northwesttrees-gaming/cctvcraft5/wiki/Iron-Pinlock)
 - [Simple Monitor](https://github.com/northwesttrees-gaming/cctvcraft5/wiki/Simple-Monitor)
 
 # Videos
