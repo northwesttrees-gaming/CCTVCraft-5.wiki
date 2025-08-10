@@ -32,7 +32,7 @@ The owner of the block can change the pincode by first entering 0000, then enter
 ## Crafting
 ![Iron Pinlock](https://raw.githubusercontent.com/northwesttrees-gaming/cctvcraft5/refs/heads/main/wiki/recipes/crafting/iron_pinlock.png)
 ### Required Resource
-``Copper Jammer``:
+``Iron Pinlock``:
 - ``x6`` Iron Ingots
 - ``x1`` [Display](https://github.com/northwesttrees-gaming/cctvcraft5/wiki/Display)
 - ``x1`` [Circuit Board](https://github.com/northwesttrees-gaming/cctvcraft5/wiki/Circuit-Board)
