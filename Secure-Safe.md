@@ -29,6 +29,11 @@ Once linked, entering the correct pincode on the pinlock will toggle the safe's 
 ## Permission USB
 After a block has been placed, its permissions can be modified using a Permission USB. This tool allows the owner to add or remove members from the block’s members list.
 
+## Oxidation
+The copper variant of the Secure Safe follows custom oxidation mechanics, gradually changing appearance over time. It supports:
+- Scraping – Removes oxidation and wax.
+- Waxing – Prevents further oxidation until scraped.
+
 # Recipes
 ## Crafting
 ![Secure Safe](https://raw.githubusercontent.com/northwesttrees-gaming/cctvcraft5/refs/heads/main/wiki/recipes/crafting/secure_safe.png)
