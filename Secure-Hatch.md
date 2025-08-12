@@ -41,11 +41,11 @@ After a block has been placed, its permissions can be modified using a Permissio
 ![Secure Hatch](https://raw.githubusercontent.com/northwesttrees-gaming/cctvcraft5/refs/heads/main/wiki/recipes/crafting/secure_hatch.png)
 ### Required Resource
 ``Iron Pinlock``:
-- ``x5`` Door material (see below)
+- ``x5`` Hatch material (see below)
 - ``x1`` [Circuit Board](https://github.com/northwesttrees-gaming/cctvcraft5/wiki/Circuit-Board)
 
 ``Full Breakdown``:
-- ``x5`` Door material (see below)
+- ``x5`` Hatch material (see below)
 - ``x2`` Copper Ingots
 - ``x2`` Green Dye
 - ``x2`` Iron Ingots
