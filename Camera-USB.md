@@ -15,6 +15,7 @@ The Camera USB can be placed in the monitor's drive app, which can then be read 
 - ``x1`` Tripwire Hook
 
 ``Full Breakdown``:
+- ``x4`` Red Dye
 - ``x3`` Iron Ingots
 - ``x2`` Copper Ingots
 - ``x2`` Nether Quartz
