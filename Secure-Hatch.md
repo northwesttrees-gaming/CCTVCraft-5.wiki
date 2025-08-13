@@ -98,7 +98,7 @@ The copper variant of the Secure Hatch follows custom oxidation mechanics, gradu
 - [Permission USB](https://github.com/northwesttrees-gaming/cctvcraft5/wiki/Permission-USB)
 
 # Videos
-| Coming Soon! |
+| [![Tutorial Video](https://raw.githubusercontent.com/northwesttrees-gaming/cctvcraft5/refs/heads/main/wiki/pages/videos/thumbnial_cctvcraft_5_1_0_video_3.jpg)](https://youtu.be/20dAzg6g6V4) |
 | --- |
 | CCTVCraft 5.1.0 - Update Video - Part 3 |
 
