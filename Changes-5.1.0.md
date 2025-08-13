@@ -1,7 +1,3 @@
-> [!NOTE]
-> # 🚧 Work In Progress!
-> Things will be subject to change on this page!
-
 # #️⃣ Build Information
 - CCTVCraft Version: ``5.1.X``
 - API Version: ``NeoForge (1.21.1)``
