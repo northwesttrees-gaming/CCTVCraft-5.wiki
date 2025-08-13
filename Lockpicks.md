@@ -50,7 +50,7 @@ When a pin is set, the light on the overlay turns green, indicating success. To 
 - [Secure Safe](https://github.com/northwesttrees-gaming/cctvcraft5/wiki/Secure-Safe)
 
 # Videos
-| Coming Soon! |
+| [![Tutorial Video](https://raw.githubusercontent.com/northwesttrees-gaming/cctvcraft5/refs/heads/main/wiki/pages/videos/thumbnial_cctvcraft_5_1_0_video_2.jpg)](https://youtu.be/EfYMZD2K4Wk) |
 | --- |
 | CCTVCraft 5.1.0 - Update Video - Part 2 |
 
