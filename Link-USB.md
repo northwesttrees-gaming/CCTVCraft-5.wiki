@@ -51,7 +51,7 @@ When right-clicking a compatible block with a Link USB, the following informatio
 | Circuit Board | cctvcraft | components/circuit_board |
 
 # Videos
-| Coming Soon! |
+| [![Tutorial Video](https://raw.githubusercontent.com/northwesttrees-gaming/cctvcraft5/refs/heads/main/wiki/pages/videos/thumbnial_cctvcraft_5_1_0_video_1.jpg)](https://youtu.be/oNQurrmD8NI) |
 | --- |
 | CCTVCraft 5.1.0 - Update Video - Part 1 |
 
