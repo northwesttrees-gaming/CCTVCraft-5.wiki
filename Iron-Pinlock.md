@@ -65,7 +65,7 @@ The owner of the block can change the pincode by first entering 0000, then enter
 - [Secure Safe](https://github.com/northwesttrees-gaming/cctvcraft5/wiki/Secure-Safe)
 
 # Videos
-| Coming Soon! |
+| [![Tutorial Video](https://raw.githubusercontent.com/northwesttrees-gaming/cctvcraft5/refs/heads/main/wiki/pages/videos/thumbnial_cctvcraft_5_1_0_video_1.jpg)](https://youtu.be/oNQurrmD8NI) |
 | --- |
 | CCTVCraft 5.1.0 - Update Video - Part 1 |
 
