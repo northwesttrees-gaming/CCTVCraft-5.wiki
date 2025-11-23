@@ -1,0 +1,14 @@
+# #️⃣ Build Information
+- CCTVCraft Version: ``5.3.X``
+- API Version: ``NeoForge (1.21.8)``
+- Minecraft Version: ``1.21.8``
+- MCreator Version: ``2025.3``
+
+# 📌 Changes
+## CCTVCraft 5.3.0
+### API and Development
+- Ported from CCTVCraft 5.2.0 to NeoForge 1.21.8
+### Textures & Models
+- Updated camera, monitor, and jammer block models and textures.
+### Fixes
+- Fixed some block right-click actions when holding a block.
