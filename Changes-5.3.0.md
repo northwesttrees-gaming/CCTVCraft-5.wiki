@@ -10,8 +10,12 @@
 - Ported from CCTVCraft 5.2.0 to NeoForge 1.21.8
 ### Textures & Models
 - Updated camera, monitor, and jammer block models and textures.
+### Added
+- Added description to lockpicks.
+- Added description to the iron pinlock.
 ### Changes
 - Bottom half of secure doors now handle permissions when breaking.
 - Some blocks now require proper permission ownership/membership to break.
 ### Fixes
 - Fixed some block right-click actions when holding a block.
+- Fixed new line description issue in some item tooltips.
