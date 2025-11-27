@@ -13,6 +13,7 @@
 ### Added
 - Added description to lockpicks.
 - Added description to the iron pinlock.
+- Added localization for Arabic, Dutch, French, German, Portuguese, and Spanish.
 ### Changes
 - Bottom half of secure doors now handle permissions when breaking.
 - Some blocks now require proper permission ownership/membership to break.
