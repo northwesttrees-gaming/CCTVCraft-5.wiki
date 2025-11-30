@@ -20,3 +20,7 @@
 ### Fixes
 - Fixed some block right-click actions when holding a block.
 - Fixed new line description issue in some item tooltips.
+
+## CCTVCraft 5.3.1
+### Fixes
+- Fixed secure hatch and secure doors not breaking properly when in creative mode.
