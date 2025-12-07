@@ -14,6 +14,7 @@
 ### Items
 - Added class C, B, A, and S upgrade chips.
 - Upgrade chips are use to unlock more feature for devices.
+- Link USB now supports alarms and utility panels.
 ### Sounds
 - Added industrial, sci-fi, and siren alarm sounds.
 ### UI
