@@ -22,12 +22,14 @@
 - Utility Panels supports Link USB and Camera USB items.
 ### Items
 - Added class C, B, A, and S upgrade chips.
+- Added Document, Music, and Empty Discs
 - Upgrade chips are use to unlock more feature for devices.
 - Link USB now supports alarms and utility panels.
 - Camera USB now supports utility panels.
 ### Sounds
 - Added industrial, sci-fi, and siren alarm sounds.
 ### UI
+- Added document editor app for the monitor.
 - Added support for colored monitor frames around the ui.
 - Updated the size of the ui for the monitor.
 - Updated the monitors desktop and drive screens.
