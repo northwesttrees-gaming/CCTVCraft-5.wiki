@@ -1,4 +1,5 @@
 # #️⃣ Build Information
+- Update Name: ``The Locked Update``
 - CCTVCraft Version: ``5.3.X``
 - API Version: ``NeoForge (1.21.8)``
 - Minecraft Version: ``1.21.8``
