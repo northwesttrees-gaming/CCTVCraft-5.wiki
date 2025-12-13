@@ -1,5 +1,5 @@
 # #️⃣ Build Information
-- Update Name: Your On Camera Update
+- Update Name: ``Your On Camera Update``
 - CCTVCraft Version: ``5.1.X``
 - API Version: ``NeoForge (1.21.1)``
 - Minecraft Version: ``1.21.1``
