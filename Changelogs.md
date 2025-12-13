@@ -1,8 +1,13 @@
 # List of Pages
 ## Released
-- [CCTVCraft - 5.0.0](https://github.com/northwesttrees-gaming/cctvcraft5/wiki/Changes-5.0.0)
-- [CCTVCraft - 5.1.0](https://github.com/northwesttrees-gaming/cctvcraft5/wiki/Changes-5.1.0)
-- [CCTVCraft - 5.2.0](https://github.com/northwesttrees-gaming/cctvcraft5/wiki/Changes-5.2.0)
-- [CCTVCraft - 5.3.0](https://github.com/northwesttrees-gaming/cctvcraft5/wiki/Changes-5.3.0)
+| Mod Build | Type | API ``Build`` | Update Name |
+| --- | --- | --- | -- |
+| [5.0](https://github.com/northwesttrees-gaming/cctvcraft5/wiki/Changes-5.0.0) | Major Release | Forge ``1.20.1`` | Your On Camera Update |
+| [5.1](https://github.com/northwesttrees-gaming/cctvcraft5/wiki/Changes-5.1.0) | Major Release | NeoForge ``1.21.1`` | Your On Camera Update |
+| [5.2](https://github.com/northwesttrees-gaming/cctvcraft5/wiki/Changes-5.2.0) | Port | NeoForge ``1.21.4`` | N/A |
+| [5.3](https://github.com/northwesttrees-gaming/cctvcraft5/wiki/Changes-5.3.0) | Major Release | NeoForge ``1.21.8`` | The Locked Update |
+
 ## Upcoming
-- [CCTVCraft - 5.4.0](https://github.com/northwesttrees-gaming/cctvcraft5/wiki/Changes-5.4.0)
+| Mod Build | Type | API (Build) | Update Name |
+| --- | --- | --- | -- |
+| [5.4](https://github.com/northwesttrees-gaming/cctvcraft5/wiki/Changes-5.4.0) | Major Release | NeoForge ``1.21.8`` | Sound The Alarm Update |
