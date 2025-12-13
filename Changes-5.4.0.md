@@ -10,6 +10,7 @@
 > It will be possible to make structures with linked security systems opening doors up to structures in the future.
 
 # #️⃣ Build Information
+- Update Name: ``Sound The Alarm Update``
 - CCTVCraft Version: ``5.4.X``
 - API Version: ``NeoForge (1.21.8)``
 - Minecraft Version: ``1.21.8``
