@@ -19,7 +19,7 @@
 # 📌 Changes
 ## CCTVCraft 5.4.0
 ### Blocks
-- Added Alarm and Utility Panel blocks.
+- Added Alarm, CD Player, and Utility Panel blocks.
 - Utility Panels supports Link USB and Camera USB items.
 ### Items
 - Added class C, B, A, and S upgrade chips.
