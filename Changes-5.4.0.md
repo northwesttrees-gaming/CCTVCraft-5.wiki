@@ -23,6 +23,8 @@
 - Camera and copper jammer block states have been reworked.
 - Cameras now display a yellow light when they are jammed.
 - Utility Panels supports Link USB and Camera USB items.
+- Utility Panels can support up to 16 USB items.
+- Utility Panels now use upgrades to control how many slots for USBs.
 ### Items
 - Added class C, B, A, and S upgrade chips.
 - Added Document, Music, and Empty Discs.
@@ -32,9 +34,11 @@
 ### Sounds
 - Added industrial, sci-fi, and siren alarm sounds.
 ### UI
-- Added document editor app for the monitor.
-- Added music editor app for the monitor.
+- Added support for music editor app for the monitor from DiscsNTunes addon mod.
 - Added support for colored monitor frames around the ui.
 - Updated the size of the ui for the monitor.
 - Updated the monitors desktop, camera and drive screens.
 - Updated several icons and buttons for the monitor ui.
+- The camera app now has support for camera information including camera dimension, camera position, and the direction the camera is facing.
+- The camera app now has support for camera distance using the Taxicab system between different devices.
+- The camera app can now select cameras from the utility panel.
