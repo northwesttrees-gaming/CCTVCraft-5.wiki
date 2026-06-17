@@ -46,5 +46,5 @@
 - The camera app now has support for camera information including camera dimension, camera position, and the direction the camera is facing.
 - The camera app now has support for camera distance using the Taxicab system between different devices.
 - The camera app can now select cameras from the utility panel.
-# Backend
+### Backend
 - Permission system now also stores the owners display name. Will require the device to be re-placed to update variables.
