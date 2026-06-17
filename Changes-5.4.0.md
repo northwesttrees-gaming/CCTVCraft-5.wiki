@@ -3,9 +3,12 @@
 
 > [!WARNING]
 > ### The change!
-> Camera USBs and Link USBs will migrate to a relative position system to support structures.
+> Camera USBs and Link USBs will support a relative position system.
+> This system is in-development and will not be fully implemented in this update.
 > ### Possible issues:
-> This will most likely require pinlocks and cameras to have their data re-added to the USB item for older saves.
+> Older blocks and link USB will not have the relative system and may require blocks to be updated by replacing them.
+> Thinks that now support this new system:
+> 1. Link USB
 > ### Why this change?
 > It will be possible to make structures with linked security systems opening doors up to structures in the future.
 
