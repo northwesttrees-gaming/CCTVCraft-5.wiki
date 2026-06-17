@@ -9,6 +9,7 @@
 > Older blocks and link USB will not have the relative system and may require blocks to be updated by replacing them.
 > Thinks that now support this new system:
 > 1. Link USB
+> 2. Camera USB
 > ### Why this change?
 > It will be possible to make structures with linked security systems opening doors up to structures in the future.
 
