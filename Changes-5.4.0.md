@@ -27,6 +27,8 @@
 - Blocks with ownership now have a NBT logic tag called cctvcraftPrivate.
 - Camera and copper jammer block states have been reworked.
 - Cameras now display a yellow light when they are jammed.
+- Monitor NBT tags have been reworked.
+- Monitors now store the utility panel's retaliative position as well as position.
 - Utility Panels can support up to 16 USB items.
 - Utility Panels now use upgrades to control how many slots for USBs.
 - Utility Panels supports Link USB and Camera USB items.
