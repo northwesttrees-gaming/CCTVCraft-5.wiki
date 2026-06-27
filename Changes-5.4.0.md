@@ -28,6 +28,8 @@
 - Camera and copper jammer block states have been reworked.
 - Cameras now display a yellow light when they are jammed.
 - Monitor NBT tags have been reworked.
+- Monitors and Cameras now are limited to 1 player use at a time, this will help with settings mismatching between players.
+- Monitor and Camera block tick updates have increased from 1 tick to 20 ticks in length to help with performance a bit.
 - Monitors now store the utility panel's retaliative position as well as position.
 - Utility Panels can support up to 16 USB items.
 - Utility Panels now use upgrades to control how many slots for USBs.
