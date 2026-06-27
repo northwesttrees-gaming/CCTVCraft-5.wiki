@@ -23,7 +23,7 @@
 # 📌 Changes
 ## CCTVCraft 5.4.0
 ### Blocks
-- Added Alarm, CD Player, and Utility Panel blocks.
+- Added Alarm and Utility Panel blocks.
 - Blocks with ownership now have a NBT logic tag called cctvcraftPrivate.
 - Camera and copper jammer block states have been reworked.
 - Cameras now display a yellow light when they are jammed.
@@ -37,7 +37,6 @@
 
 ### Items
 - Added class C, B, A, and S upgrade chips.
-- Added Document, Music, and Empty Discs.
 - Camera USB now can be placed in utility panels.
 - Link USB now supports alarms and utility panels.
 - Upgrade chips are use to unlock more feature for devices.
