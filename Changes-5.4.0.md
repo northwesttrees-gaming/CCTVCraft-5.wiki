@@ -52,6 +52,7 @@
 - Added desktop app labels for addon/core mod.
 - The camera app now has a button that can turn the selected camera on/off remotely.
 - The camera app now has a button the owner can use to remotely turn the cameras permission status to private or public.
+- The camera app now has a button to show the last six logged events for the camera.
 - The camera app now has a permissions info page that shows information about, The blocks owner display name, The owners current online status, if the camera is private or public for members, and the current users permission access level eg Owner, Member, Unknown.
 - The camera app can now select cameras from the utility panel.
 - The camera app now has support for camera distance using the Taxicab system between different devices.
