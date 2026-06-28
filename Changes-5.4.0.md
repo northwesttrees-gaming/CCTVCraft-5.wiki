@@ -48,6 +48,8 @@
 - Added support for music editor app for the monitor from DiscsNTunes addon mod.
 - Added support for colored monitor frames around the ui.
 - Added a camera member app screen for changing camera members remotely.
+- Added a camera logs app screen for owners to log events.
+- Added desktop app labels for addon/core mod.
 - The camera app now has a button that can turn the selected camera on/off remotely.
 - The camera app now has a button the owner can use to remotely turn the cameras permission status to private or public.
 - The camera app now has a permissions info page that shows information about, The blocks owner display name, The owners current online status, if the camera is private or public for members, and the current users permission access level eg Owner, Member, Unknown.
