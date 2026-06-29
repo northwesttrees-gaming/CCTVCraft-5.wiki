@@ -24,6 +24,7 @@
 ## CCTVCraft 5.4.0
 ### Blocks
 - Added Alarm and Utility Panel blocks.
+- Added Utility Panel crafting recipe
 - Blocks with ownership now have a NBT logic tag called cctvcraftPrivate.
 - Camera and copper jammer block states have been reworked.
 - Cameras now display a yellow light when they are jammed.
