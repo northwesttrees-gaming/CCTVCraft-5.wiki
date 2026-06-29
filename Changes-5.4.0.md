@@ -36,10 +36,15 @@
 - Utility Panels supports Link USB and Camera USB items.
 
 ### Items
-- Added class C, B, A, and S upgrade chips.
+- Added Class C, B, A, and S upgrade chips.
+- Added Alarm USB item.
+- Added Alarm USB crafting recipe.
+- Alarm USB now can be placed in utility panels.
 - Camera USB now can be placed in utility panels.
+- Camera USB now shows linked data.
 - Link USB now supports alarms and utility panels.
 - Upgrade chips are use to unlock more feature for devices.
+- Updated tooltip for Camera Usb description.
 
 ### Sounds
 - Added industrial, sci-fi, and siren alarm sounds.
