@@ -69,3 +69,7 @@
 
 ### Backend
 - Permission system now also stores the owners display name. Will require the device to be re-placed to update variables.
+- Players will now view from the center of the camera lens for each rotation for the simple wall camera.
+
+# Fixes
+- Fixed player placement and rotation for camera view with the simple wall camera.
