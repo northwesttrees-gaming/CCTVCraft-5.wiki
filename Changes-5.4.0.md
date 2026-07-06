@@ -22,6 +22,11 @@
 
 # 📌 Changes
 ## CCTVCraft 5.4.0
+### Advancements
+- Added Uptime which is unlocked when linking a utility panel to a monitor.
+- Added Music To My Ears which is unlocked when turning on a alarm from the monitor alarm app.
+- Added DJsNDiscs which is unlocked if you open the DiscsNTunez addon monitor app.
+
 ### Blocks
 - Added Alarm and Utility Panel blocks.
 - Added Utility Panel crafting recipe
