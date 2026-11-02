@@ -45,15 +45,16 @@
 - Added Class C, B, A, and S upgrade chips.
 - Added Alarm USB item.
 - Added Alarm USB crafting recipe.
+- Added Basic Screwdriver and recipe.
 - Alarm USB now can be placed in utility panels.
 - Camera USB now can be placed in utility panels.
 - Camera USB now shows linked data.
 - Link USB now supports alarms and utility panels.
 - Upgrade chips are use to unlock more feature for devices.
-- Updated tooltip for Camera Usb description.
+- Updated tooltip for Camera USB description.
 
 ### Sounds
-- Added industrial, sci-fi, and siren alarm sounds.
+- Added industrial, sci-fi, and siren alarm sounds, attributes can be found here on the attributes wiki page.
 
 ### UI
 - Added a new app for alarms similar to the new camera app.
@@ -79,3 +80,6 @@
 
 # Fixes
 - Fixed player placement and rotation for camera view with the simple wall camera.
+
+# Known Issues
+- Cameras at times can sometimes be pointed into blocks which can be used to view caves, a fix will take some time to figure out for this.
