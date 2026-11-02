@@ -14,33 +14,13 @@ Some apps require monitor and/or device permissions to use. One example is to ad
 Breaking a Simple Monitor without a keyboard will only drop the monitor. If the keyboard is attached, it will drop the keyboard as well as the monitor. Depending on the colour of the monitor, the correct monitor colour will be dropped for the block broken. It also requires a stone pickaxe or better to break the block. Breaking this block also takes some time to break, so it's recommended to have an Iron or better tool to break the block.
 
 # Apps and Menus
-There are a few apps and menus that make up the monitor. Main ones being Desktop, Drive and Camera apps. Many apps have an X button on the top right of the window, which can return the player to the desktop menu.
+We are always finding new things to expand the monitor device with. We have added support for several things both base mod and expansions that would be to complex to add the the core mod.
 
-## Desktop
-The desktop app allows you to select apps directly from the start-up screen without much hassle. It also has an IO button to turn off the monitor.
-
-## Drive App
-The drive app allows you to place a USB drive into the drive slot, which contains data. This data can then be used by another app, such as the Camera app, to use the data stored.
-
-## Camera App
-The Simple Monitor has support for 4 cameras. It is also possible to remotely turn on and off the cameras as well as see the camera's current status. There are also two actions for the camera app.
-
-### Adding A Camera
-1. To add a camera, the [Camera USB](https://github.com/northwesttrees-gaming/cctvcraft5/wiki/Camera-USB) must contain data about the camera.
-2. The camera on the USB must be in the same dimensions as the monitor.
-3. The Camera USB must be in the slot in the drive app.
-4. Enable the add camera mode using the + button, which will outline the button.
-5. Click the camera button A, B, C, or D to assign the camera to the slot.
-
-### Removing A Camera
-1. Select the remove camera mode using the - button, which will outline the button.
-2. Select the camera button A, B, C or D to remove the camera from the slot.
-
-### Turning On Cameras
-It is also possible to turn on a camera once the camera is added. By default, the camera will be turned off once added. Using the switches under the lights, it is possible to toggle the camera on and off remotely as long as the camera is not jammed.
-
-### Viewing The Camera
-To view an added camera, ensure that the add and remove modes are not outlined; if one is outlined, press the button to disable the mode. Once done, to view the camera, click the camera button you wish to view. If the camera is jammed or off, the player will view the monitor's location. When the camera is in the on state, it's possible to view the camera that you saved. To exit the camera view mode you can press Q by default when viewing a camera to return to the monitor and camera app screen.
+- Desktop: This page allows you to access other apps on the monitor.
+- Drive App: This page allows you to add discs and other devices to the monitor and use them in other apps.
+- Camera App: This app allows you to view and manage cameras remotely. Read [this page](https://github.com/northwesttrees-gaming/CCTVCraft-5/wiki/Camera-App) for more information.
+- Alarm App: This app allows you to turn on/off alarms remotely. Read this page for more information.
+- Music Editor App: Only available when DiscsNTunes is installed, allows you to make your own music discs.
 
 # Recipes
 ## Crafting
