@@ -1,4 +1,6 @@
 # Overview
+This is a UI page for the [Simple Monitor](https://github.com/northwesttrees-gaming/CCTVCraft-5/wiki/Simple-Monitor)
+
 As of 5.4 it is possible to view a camera and use many features in the app from event logging, permissions, members, and info screens for various information about the device. It's also still possible to view the camera from the monitor like in older versions. In this version it's possible to link up to 16 devices to the camera using a single utility panel.
   
 Before 5.4 Simple Monitor had support for 4 cameras. It was also possible to remotely turn on and off the cameras as well as see the camera's current status. There are also two actions for the camera app.
@@ -29,3 +31,16 @@ Assuming the utility panel is on you will see the camera show up in the camera a
 - Toggle Switch: Turns on/off the camera from the monitor.
 - Status Light: Shows the state the monitor is currently in.
 - Distance Bar: Show how close the device is from the monitor lower bars are closer to the monitor.
+
+## Device Event Log Settings
+- Log Camera Viewing: When enabled, when a camera is viewed, a record is stored to the device.
+- Log Camera Jamming: When enabled, when a camera is jammed using a jammer, a record is stored to the device.
+- Log Permission Changes: When enabled, when the permission changes for the device, a record is stored to the device.
+- Log State Changes: When enabled, when the camera turns on or off, a record is stored to the device.
+- Log Member Changes: When enabled, when a member is added or removed, a record is stored to the device.
+
+## Member Permission Settings
+- Add Member: Adds the player display name from the input box to allow that member permission to the device.
+- Remove Member: Removes the player display name from the input box to revoke that members permission to the device.
+- List Members: Prints out a list of display names added to the device.
+- Input Box: Case sensitive, used to type the display name of the member you wish to add or remove permission for the device.
