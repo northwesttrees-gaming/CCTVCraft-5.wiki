@@ -26,6 +26,8 @@
 - Added Uptime which is unlocked when linking a utility panel to a monitor.
 - Added Music To My Ears which is unlocked when turning on a alarm from the monitor alarm app.
 - Added DJsNDiscs which is unlocked if you open the DiscsNTunez addon monitor app.
+- Added A Turn For The Better, it is unlocked after using a basic screw driver.
+- Added S For Super, it is unclocked after you craft a class S upgrade.
 
 ### Blocks
 - Added Alarm and Utility Panel blocks.
