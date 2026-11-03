@@ -39,7 +39,7 @@ The Alarm USB can be stored in the device slots in the [Utility Panel](https://g
 - [Alarm](https://github.com/northwesttrees-gaming/cctvcraft5/wiki/Alarm)
 
 # Videos
-| [![Tutorial Video](https://raw.githubusercontent.com/northwesttrees-gaming/cctvcraft5/refs/heads/main/wiki/pages/videos/thumbnial_cctvcraft_5_4_0_video_1.jpg)](https://youtu.be/6BKhFS49KYI) |
+| [![Tutorial Video](https://raw.githubusercontent.com/northwesttrees-gaming/cctvcraft5/refs/heads/main/wiki/pages/videos/thumbnial_cctvcraft_5_4_0_video_1.jpg)](https://youtu.be/IWLa0bT_9V4) |
 | --- |
 | CCTVCraft 5.4.0 - Update Video |
 
