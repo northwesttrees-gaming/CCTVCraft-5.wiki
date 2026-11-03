@@ -36,7 +36,7 @@ Keep in mind that you require permission for the block for this action to work.
 | CCTVCraft 5.4.0 - Update Video |
 
 # Changes
-- ``5.0.0``
+- ``5.4.0``
   - Added a new tool called Basic Screwdriver
   - Added crafting recipe for the item.
   - Added advancement related to the item.
