@@ -1,6 +1,3 @@
-> [!IMPORTANT]
-> This page is for a upcoming version of the mod.
-
 > [!WARNING]
 > ### The change!
 > Camera USBs and Link USBs will support a relative position system.
