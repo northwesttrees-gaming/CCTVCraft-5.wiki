@@ -77,8 +77,8 @@
 - Permission system now also stores the owners display name. Will require the device to be re-placed to update variables.
 - Players will now view from the center of the camera lens for each rotation for the simple wall camera.
 
-# Fixes
+### Fixes
 - Fixed player placement and rotation for camera view with the simple wall camera.
 
-# Known Issues
+### Known Issues
 - Cameras at times can sometimes be pointed into blocks which can be used to view caves, a fix will take some time to figure out for this.
