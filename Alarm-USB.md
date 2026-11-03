@@ -44,8 +44,7 @@ The Alarm USB can be stored in the device slots in the [Utility Panel](https://g
 | CCTVCraft 5.4.0 - Update Video |
 
 # Changes
-- ``5.0.0``
-  - Added a new tool called Camera USB
-  - Camera USBs store Camera data by right-clicking on the camera when it's in the on state.
-  - Camera USBs can be used in the Monitor Drive App.
-  - Monitor Camera Apps use the Camera USB data to link cameras to the monitor.
+- ``5.4.0``
+  - Added a new tool called Alarm USB
+  - Alarm USBs store Alarm data by right-clicking on the alarm when it's in the on state.
+  - Alarm USBs can be stored in the Utility Panel device slots.
