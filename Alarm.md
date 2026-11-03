@@ -55,8 +55,8 @@ All alarm sounds are under the attribution licenses and can be found on [this wi
 
 # Changes
 - ``5.4.0``
-  - Added Utility Panel
-  - Added Utility Panel crafting recipe
-  - Utility Panels can support up to 16 USB items.
-  - Utility Panels now use upgrades to control how many slots for USBs.
-  - Utility Panels supports Link USB and Camera USB items.
+  - Added Music To My Ears which is unlocked when turning on a alarm from the monitor alarm app.
+  - Added the Alarm block.
+  - Added Alarm crafting recipe.
+  - Added monitor app support for this device.
+  - Added Basic Screwdriver and Alarm USB support.
