@@ -82,3 +82,9 @@
 
 ### Known Issues
 - Cameras at times can sometimes be pointed into blocks which can be used to view caves, a fix will take some time to figure out for this.
+
+## CCTVCraft 5.4.1
+### Fixes
+- Fixed issue with players able to see through blocks when rotating the camera
+- Added the fix to keybinds when rotating the camera
+- Added the fix to camera blocks when blocks are placed next to the camera.
