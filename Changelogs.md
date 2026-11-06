@@ -12,4 +12,4 @@
 ## Upcoming
 | Mod Build | Type | API (Build) | Update Name |
 | --- | --- | --- | -- |
-| ??? | Major Release | ??? | ??? |
+| [5.6](https://github.com/northwesttrees-gaming/cctvcraft5/wiki/Changes-5.6.0) | Major Release | NeoForge ``1.21.1`` | The Droned Update |
