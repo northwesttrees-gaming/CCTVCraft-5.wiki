@@ -10,5 +10,6 @@
 ### API and Development
 - Changed MCreator version to 2026.1
 ### Blocks
+- Some blocks can now be found under vanilla creative tabs.
 - Jammers and Alarms now use MCreators blockstate feature support.
 - More to come!
