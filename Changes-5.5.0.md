@@ -9,4 +9,6 @@
 ## CCTVCraft 5.5.0
 ### API and Development
 - Changed MCreator version to 2026.1
-- More to come soon!
+### Blocks
+- Jammers and Alarms now use MCreators blockstate feature support.
+- More to come!
