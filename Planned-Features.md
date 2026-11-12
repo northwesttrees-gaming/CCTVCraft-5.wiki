@@ -1,39 +1,12 @@
-# 5.1.0 Todo List
-- [x] Porting to NeoForge 1.21.1
-- [ ] CCTVCraft Advancements
-- [x] Iron Pinlock
-- [x] Secure Doors
-  - Doors that can be linked to a pinlock.
-- [ ] Secure Hatches
-  - Hatches that combine stairs with trapdoors that can be linked to pinlocks.
-- [ ] Secure Safes
-  - Storage blocks that can be linked to pinlocks.
-- [ ] Lockpicking
-  - Bypass tool for secure blocks.
-- [x] Link USB
-  - A tool that can link a device to another device.
-# 5.2.0 Todo List
-- [ ] Porting to NeoForge 1.21.4
-- [ ] CCTVCraft Advancements
-- [ ] Agribot
-  - Tends to crops on farmland.
-- [ ] Bot Chaging Station
-  - Provides bots with energy to perform their tasks.
-- [ ] Solar Panel
-  - Provides a source of energy through the sun.
-- [ ] Battery
-  - Provides a source of energy storage and distribution.
-- [ ] Sugarcane Crop
-  - A crop that grows on farmland.
-- [ ] Pumpkin Crop
-  - A crop that grows on farmland.
-- [ ] Mellon Crop
-  - A crop that grows on farmland.
-- [ ] Cocoa Crop
-  - A crop that grows on farmland.
-- [ ] Brown Mushroom Crop
-  - A crop that grows on farmland.
-- [ ] Red Mushroom Crop
-  - A crop that grows on farmland.
-# Future Versions
-- Even more features!
+# CCTVCraft 5.5.0
+[x] Camera mode NPCs that represent the player using the monitor.
+[x] NPC damage and death mechanics that effects the player viewing the camera.
+[ ] Drones & Drone Controls
+[ ] Drone Energy Mechanics
+[ ] Drone Tools (Machine Pickaxe, Machine Hammer, Machine Bow, Grapple Bow.)
+[ ] Drone Upgrades (uses C, B, A, and S to upgrade battery capacity, and cargo capacity)
+[ ] Drone Charging Station
+[ ] Dyable Drones
+[ ] Drone Camera Mode Integration
+[ ] Drone App
+[ ] Drone USB & Utility Panel Support
