@@ -10,6 +10,8 @@
 ### API and Development
 - Changed MCreator version to 2026.1
 ### Blocks
-- Some blocks can now be found under vanilla creative tabs.
-- Jammers and Alarms now use MCreators blockstate feature support.
-- More to come!
+- NPCs now spawn when players view cameras at monitors.
+- NPCs use the same armor and will work with modded armor.
+- NPCs health, max health, oxygen, armor, burn time, is all stored.
+- If the NPC dies, the player will exit camera view and die, respawning at their spawn location.
+- More coming soon, stay tuned!
