@@ -7,6 +7,7 @@
 
 # 📌 Changes
 ## CCTVCraft 5.5.0
+- More coming soon, stay tuned!
 ### API and Development
 - Changed MCreator version to 2026.2
 - Ported to NeoForge 26.1.2
@@ -16,7 +17,6 @@
 - NPCs use the same armor and will work with modded armor.
 - NPCs health, max health, oxygen, armor, burn time, is all stored.
 - If the NPC dies, the player will exit camera view and die, respawning at their spawn location.
-- More coming soon, stay tuned!
 ### Fixes
 - Fixed issue after porting to Secure doors due to blockstate check changes in newer version.
 - Fixed issue where players could move when lockpicking on newer version.
