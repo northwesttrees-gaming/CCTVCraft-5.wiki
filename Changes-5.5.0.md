@@ -1,9 +1,9 @@
 # #️⃣ Build Information
 - Update Name: ``The Drone Update``
-- CCTVCraft Version: ``5.6.X``
-- API Version: ``NeoForge (1.21.1)``
-- Minecraft Version: ``1.21.1``
-- MCreator Version: ``2026.1``
+- CCTVCraft Version: ``5.5.X``
+- API Version: ``NeoForge (26.1.2)``
+- Minecraft Version: ``26.1.2``
+- MCreator Version: ``2026.2``
 
 # 📌 Changes
 ## CCTVCraft 5.5.0
