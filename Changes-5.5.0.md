@@ -18,15 +18,24 @@
 - NPCs use the same armor and will work with modded armor.
 - NPCs health, max health, oxygen, armor, burn time, is all stored.
 - If the NPC dies, the player will exit camera view and die, respawning at their spawn location.
+### Commands
+- Added a cctvcraft command to hide or show help for controls.
+### Entities
+- Added the drone entity.
+- Drones can be dyed.
+- Drones drop the drone item related to their dyed color.
 ### Items
 - Items are now added to some related vanilla creative tabs.
 - Added a blade for drone crafting, and blade crafting recipe.
 - Added Drone items which can spawn drones and drone crafting recipes.
 - Added drone drills and drone drill crafting recipes.
-### Entities
-- Added the drone entity.
-- Drones can be dyed.
-- Drones drop the drone item related to their dyed color.
+### Overlays
+- Added Camera view control help overlay.
+### Script
+- Added Java code snippets to get the user keybind for control help.
+### Variables
+- The camera view variable has since been swapped to a string variable.
+- Made a converter to swap to the new variable system.
 ### Fixes
 - Fixed issue after porting to Secure doors due to blockstate check changes in newer version.
 - Fixed issue where players could move when lockpicking on newer version.
